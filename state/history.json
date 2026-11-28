@@ -2465,7 +2465,7 @@
         "shares": 1,
         "ig_reels_avg_watch_time": 7277
       },
-      "metrics_stage": "48h"
+      "metrics_stage": "7d"
     },
     {
       "id": "202611211026",
@@ -2680,7 +2680,17 @@
       "cover_text": "*SNOW* COLOR",
       "media_id": "17947037793390499",
       "permalink": "https://www.instagram.com/reel/DgMiS98Bv8b/",
-      "posted_at": "2026-11-26T07:11:18+00:00"
+      "posted_at": "2026-11-26T07:11:18+00:00",
+      "metrics": {
+        "views": 303,
+        "reach": 244,
+        "likes": 2,
+        "comments": 0,
+        "saved": 0,
+        "shares": 0,
+        "ig_reels_avg_watch_time": 8054
+      },
+      "metrics_stage": "48h"
     },
     {
       "id": "202611261026",
@@ -2695,7 +2705,17 @@
       "cover_text": "*ALARM* SMELL",
       "media_id": "18120827989812365",
       "permalink": "https://www.instagram.com/reel/DgM9x49h4B7/",
-      "posted_at": "2026-11-26T11:11:11+00:00"
+      "posted_at": "2026-11-26T11:11:11+00:00",
+      "metrics": {
+        "views": 161,
+        "reach": 124,
+        "likes": 1,
+        "comments": 0,
+        "saved": 0,
+        "shares": 0,
+        "ig_reels_avg_watch_time": 7528
+      },
+      "metrics_stage": "48h"
     },
     {
       "id": "202611261453",
@@ -2771,6 +2791,21 @@
       "media_id": "18157974628531490",
       "permalink": "https://www.instagram.com/reel/DgR46WMPpwH/",
       "posted_at": "2026-11-28T09:04:53+00:00"
+    },
+    {
+      "id": "202611281359",
+      "title": "Three Orange Secrets",
+      "series": "Three",
+      "bank_id": null,
+      "hook": "Can you tell what this is? It's an orange, and here are three things you didn't know about it",
+      "fact": "orange: Oranges grown in warm tropical climates stay bright green on the outside even when fully ripe. / Every navel orange grown today comes from cuttings of one single mutated tree found in Brazil. / The oil inside an orange peel can instantly dissolve and pop an inflated rubber balloon.",
+      "narration": "Can you tell what this is? It's an orange, and here are three things you didn't know about it. One. Oranges grown in warm tropical climates stay bright green on the outside even when fully ripe. Two. Every navel orange grown today comes from cuttings of one single mutated tree found in Brazil. Three. The oil inside an orange peel can instantly dissolve and pop an inflated rubber balloon. Which one surprised you most?",
+      "caption": "How orange peel oil pops an inflated balloon.\n\nOrange rinds are packed with a natural oil called limonene that gives off that fresh citrus smell. Limonene is a hydrocarbon solvent, which means it quickly breaks down non-polar materials like the latex rubber in balloons. Even a single tiny droplet from a squeezed peel weakens the stretched rubber in under a second. The pressure does the rest and it pops with a loud snap. I definitely jumped the first time I tried it on my kitchen counter.\n\nSend this to the person who loves cool kitchen science tricks.\n\nFollow for a new one every day.\n\n#orange #citrus #orangepeel #navelorange #limonene #aigenerated",
+      "hook_text": "",
+      "cover_text": "*ORANGE* SECRETS",
+      "media_id": "18143712289627936",
+      "permalink": "https://www.instagram.com/reel/DgSfi4uBnkH/",
+      "posted_at": "2026-11-28T14:42:26+00:00"
     }
   ],
   "pending": null,
@@ -2806,6 +2841,8 @@
     "b011",
     "b056",
     "t19",
-    "t25"
+    "t25",
+    "t29",
+    "t30"
   ]
 }
