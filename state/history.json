@@ -2490,7 +2490,7 @@
         "shares": 0,
         "ig_reels_avg_watch_time": 7087
       },
-      "metrics_stage": "48h"
+      "metrics_stage": "7d"
     },
     {
       "id": "202611220627",
@@ -2730,7 +2730,17 @@
       "cover_text": "*TOILET* SECRETS",
       "media_id": "18134282459308648",
       "permalink": "https://www.instagram.com/reel/DgNb6wJu4QL/",
-      "posted_at": "2026-11-26T15:35:36+00:00"
+      "posted_at": "2026-11-26T15:35:36+00:00",
+      "metrics": {
+        "views": 1172,
+        "reach": 1039,
+        "likes": 7,
+        "comments": 0,
+        "saved": 0,
+        "shares": 4,
+        "ig_reels_avg_watch_time": 9057
+      },
+      "metrics_stage": "48h"
     },
     {
       "id": "202611270627",
@@ -2806,6 +2816,21 @@
       "media_id": "18143712289627936",
       "permalink": "https://www.instagram.com/reel/DgSfi4uBnkH/",
       "posted_at": "2026-11-28T14:42:26+00:00"
+    },
+    {
+      "id": "202611290627",
+      "title": "Brushing Teeth Rinsing Mistake",
+      "series": "brushing teeth mistake",
+      "bank_id": "b066",
+      "hook": "Never rinse your mouth after brushing your teeth",
+      "fact": "Rinsing your mouth with water right after brushing washes away most of the toothpaste's protection.",
+      "narration": "Never rinse your mouth after brushing your teeth. Why is rinsing so bad? Rinsing immediately washes away the toothpaste's protection before it can strengthen your teeth. It is like putting on sunscreen and stepping right into the shower. Just spit out the extra foam, so that the",
+      "caption": "Rinsing after brushing your teeth actually washes away most of your toothpaste protection.\n\nI always thought rinsing with water right after brushing was just part of the routine. Turns out, fluoride works best if it stays on your teeth. When you rinse immediately with water, you flush the active ingredients straight down the drain. Dentists recommend just spitting out the excess foam and leaving the rest alone. Honestly, my mouth felt a little weird the first time I tried skipping the rinse, but now it feels totally normal 🦷\n\nSave this for the next time you brush your teeth before bed.\n\nFollow for a new one every day.\n\n#dentalcare #healthtips #brushingteeth #oralhygiene #toothpaste #aigenerated",
+      "hook_text": "DON'T *RINSE* AFTER BRUSHING TEETH",
+      "cover_text": "*NEVER* RINSE",
+      "media_id": "18043006751891365",
+      "permalink": "https://www.instagram.com/reel/DgUUtt4hutG/",
+      "posted_at": "2026-11-29T07:46:20+00:00"
     }
   ],
   "pending": null,
