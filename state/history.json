@@ -2780,7 +2780,17 @@
       "cover_text": "*LAST* DIGIT TEST",
       "media_id": "18140540725633619",
       "permalink": "https://www.instagram.com/reel/DgPgQWQRoeD/",
-      "posted_at": "2026-11-27T10:51:00+00:00"
+      "posted_at": "2026-11-27T10:51:00+00:00",
+      "metrics": {
+        "views": 207,
+        "reach": 160,
+        "likes": 1,
+        "comments": 0,
+        "saved": 0,
+        "shares": 0,
+        "ig_reels_avg_watch_time": 7262
+      },
+      "metrics_stage": "48h"
     },
     {
       "id": "202611271450",
@@ -2856,6 +2866,21 @@
       "media_id": "17924114943461763",
       "permalink": "https://www.instagram.com/reel/DgUrEOZRwQz/",
       "posted_at": "2026-11-29T11:01:38+00:00"
+    },
+    {
+      "id": "202611291401",
+      "title": "Apple Secrets",
+      "series": "Three",
+      "bank_id": null,
+      "hook": "Can you tell what this is? It's an apple, and here are three things you didn't know about it",
+      "fact": "apple: An apple floats in water because twenty-five percent of its volume is trapped air. / Leaving apples in a bowl makes nearby fruit ripen faster by releasing a natural gas. / Cold storage allows picked apples to stay crisp and fresh for up to ten months.",
+      "narration": "Can you tell what this is? It's an apple, and here are three things you didn't know about it. One. An apple floats in water because twenty-five percent of its volume is trapped air. Two. Leaving apples in a bowl makes nearby fruit ripen faster by releasing a natural gas. Three. Cold storage allows picked apples to stay crisp and fresh for up to ten months. Which one surprised you most?",
+      "caption": "I never realized why apples float so easily in a bowl of water.\n\nIt turns out a quarter of an apple's volume is just tiny pockets of air trapped inside the cell tissue. That low density acts like a natural life jacket to keep them afloat. It also explains why they make such a loud crunch sound when you bite into one.\n\nSend this to the person who always brings an apple for lunch.\n\nFollow for a new one every day.\n\n#apples #foodscience #applefacts #kitchenhacks #freshfruit #aigenerated",
+      "hook_text": "",
+      "cover_text": "*APPLE* SECRETS",
+      "media_id": "18087719234722797",
+      "permalink": "https://www.instagram.com/reel/DgVDa0GBdtz/",
+      "posted_at": "2026-11-29T14:34:59+00:00"
     }
   ],
   "pending": null,
