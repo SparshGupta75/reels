@@ -2515,7 +2515,7 @@
         "shares": 0,
         "ig_reels_avg_watch_time": 7808
       },
-      "metrics_stage": "48h"
+      "metrics_stage": "7d"
     },
     {
       "id": "202611231105",
@@ -2755,7 +2755,17 @@
       "cover_text": "*BRAIN* FREEZE",
       "media_id": "17947381362090454",
       "permalink": "https://www.instagram.com/reel/DgPFI3hucTq/",
-      "posted_at": "2026-11-27T06:54:31+00:00"
+      "posted_at": "2026-11-27T06:54:31+00:00",
+      "metrics": {
+        "views": 156,
+        "reach": 130,
+        "likes": 1,
+        "comments": 0,
+        "saved": 0,
+        "shares": 0,
+        "ig_reels_avg_watch_time": 7893
+      },
+      "metrics_stage": "48h"
     },
     {
       "id": "202611271026",
@@ -2831,6 +2841,21 @@
       "media_id": "18043006751891365",
       "permalink": "https://www.instagram.com/reel/DgUUtt4hutG/",
       "posted_at": "2026-11-29T07:46:20+00:00"
+    },
+    {
+      "id": "202611291026",
+      "title": "The Hidden Bump on Keypad 5 Keys",
+      "series": "hidden design of buttons",
+      "bank_id": "b047",
+      "hook": "Your keypad five key has a raised bump",
+      "fact": "The little raised bump on the 5 key of keypads lets you find your place without looking.",
+      "narration": "Your keypad five key has a raised bump. So why is it there? It sits in the middle of the number grid like a home base for your finger. Feeling that spot lets you reach every other number around it without looking, which is why on a keypad...",
+      "caption": "The keypad five key bump is actually a clever design feature.\n\nIf you check a keypad on a numpad or phone, you can often spot a little raised bump on the five key. It sits in the middle of the number grid so your finger can find its place without looking. That makes it easy to reach every other number around it, which is a big help for blind users. I honestly never paid attention to it until recently.\n\nSave this for the next time you use a keypad.\n\nFollow for a new one every day.\n\n#design #everydayobjects #keypads #numpad #buttondesign #aigenerated",
+      "hook_text": "YOUR 5 KEY HAS A *BUMP*",
+      "cover_text": "*FIVE* KEY BUMP",
+      "media_id": "17924114943461763",
+      "permalink": "https://www.instagram.com/reel/DgUrEOZRwQz/",
+      "posted_at": "2026-11-29T11:01:38+00:00"
     }
   ],
   "pending": null,
