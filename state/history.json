@@ -2830,7 +2830,17 @@
       "cover_text": "*SLEEPING* NOSE",
       "media_id": "18157974628531490",
       "permalink": "https://www.instagram.com/reel/DgR46WMPpwH/",
-      "posted_at": "2026-11-28T09:04:53+00:00"
+      "posted_at": "2026-11-28T09:04:53+00:00",
+      "metrics": {
+        "views": 178,
+        "reach": 139,
+        "likes": 1,
+        "comments": 0,
+        "saved": 0,
+        "shares": 0,
+        "ig_reels_avg_watch_time": 6168
+      },
+      "metrics_stage": "48h"
     },
     {
       "id": "202611281359",
@@ -2906,6 +2916,21 @@
       "media_id": "18122388964999309",
       "permalink": "https://www.instagram.com/reel/DgW7aFrBb_i/",
       "posted_at": "2026-11-30T08:02:53+00:00"
+    },
+    {
+      "id": "202611301026",
+      "title": "The shaving myth",
+      "series": "body myth",
+      "bank_id": "b068",
+      "hook": "Shaving doesn't make hair grow back thicker or darker",
+      "fact": "Shaving doesn't make hair grow back thicker or darker.",
+      "narration": "Shaving doesn't make hair grow back thicker or darker. Why would you think that? A razor cuts each hair straight across, leaving a blunt tip that feels coarser as it grows. It feels stubby instead of a soft point. The hair itself is unchanged, because",
+      "caption": "Shaving doesn't make hair grow back thicker or darker.\n\nIt feels coarser because a razor cuts each hair straight across, leaving a blunt tip. Once that hair starts to grow out, that square edge brushes against your skin and feels rougher than a natural, tapered hair end. The hair itself is unchanged.\n\nFollow for a new one every day.\n\n#bodycare #beautyfacts #skincaremyths #shavingtips #hairgrowth #aigenerated",
+      "hook_text": "SHAVING DOES NOT *THICKEN* HAIR",
+      "cover_text": "*SHAVING* HAIR MYTH",
+      "media_id": "17879452206582168",
+      "permalink": "https://www.instagram.com/reel/DgXjZAiobUi/",
+      "posted_at": "2026-11-30T13:52:50+00:00"
     }
   ],
   "pending": null,
