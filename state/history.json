@@ -2805,7 +2805,17 @@
       "cover_text": "*STICKY* TAPE SECRETS",
       "media_id": "18134868394773379",
       "permalink": "https://www.instagram.com/reel/DgQAdc4ANL5/",
-      "posted_at": "2026-11-27T15:32:48+00:00"
+      "posted_at": "2026-11-27T15:32:48+00:00",
+      "metrics": {
+        "views": 151,
+        "reach": 127,
+        "likes": 2,
+        "comments": 0,
+        "saved": 0,
+        "shares": 0,
+        "ig_reels_avg_watch_time": 9293
+      },
+      "metrics_stage": "48h"
     },
     {
       "id": "202611280627",
@@ -2881,6 +2891,21 @@
       "media_id": "18087719234722797",
       "permalink": "https://www.instagram.com/reel/DgVDa0GBdtz/",
       "posted_at": "2026-11-29T14:34:59+00:00"
+    },
+    {
+      "id": "202611300627",
+      "title": "How Soap Really Works",
+      "series": "how soap works",
+      "bank_id": "b067",
+      "hook": "Soap does not actually kill most germs",
+      "fact": "Soap mostly doesn't kill germs; it lifts them off your skin so water can wash them away.",
+      "narration": "Soap does not actually kill most germs. So why does it work? It acts like double-sided tape. One side sticks to the oily film on your skin, while the other grabs the tap water. Scrubbing with water floats everything down the drain because...",
+      "caption": "How soap washes away germs without actually killing them.\n\nMost people think hand soap works like a disinfectant that destroys bacteria on contact. Soap is actually a mechanical cleaner that detaches dirt and germs from your skin. One side locks onto oils while the other side locks onto water. Scrubbing under running water easily carries the trapped germs straight down the drain.\n\nSave this for the next time you wash your hands 🧼\n\nFollow for a new one every day.\n\n#hygiene #health #handwashing #soapscience #everydayfacts #aigenerated",
+      "hook_text": "SOAP DOES *NOT* KILL GERMS",
+      "cover_text": "*SOAP* GERMS",
+      "media_id": "18122388964999309",
+      "permalink": "https://www.instagram.com/reel/DgW7aFrBb_i/",
+      "posted_at": "2026-11-30T08:02:53+00:00"
     }
   ],
   "pending": null,
