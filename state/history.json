@@ -2582,15 +2582,15 @@
       "permalink": "https://www.instagram.com/reel/DgHe0DRBD8s/",
       "posted_at": "2026-11-24T08:04:25+00:00",
       "metrics": {
-        "views": 142,
-        "reach": 116,
-        "likes": 1,
+        "views": 143,
+        "reach": 117,
+        "likes": 2,
         "comments": 0,
         "saved": 0,
         "shares": 0,
-        "ig_reels_avg_watch_time": 6404
+        "ig_reels_avg_watch_time": 6501
       },
-      "metrics_stage": "48h"
+      "metrics_stage": "7d"
     },
     {
       "id": "202611241513",
@@ -2880,7 +2880,17 @@
       "cover_text": "*NEVER* RINSE",
       "media_id": "18043006751891365",
       "permalink": "https://www.instagram.com/reel/DgUUtt4hutG/",
-      "posted_at": "2026-11-29T07:46:20+00:00"
+      "posted_at": "2026-11-29T07:46:20+00:00",
+      "metrics": {
+        "views": 165,
+        "reach": 128,
+        "likes": 0,
+        "comments": 0,
+        "saved": 0,
+        "shares": 0,
+        "ig_reels_avg_watch_time": 6747
+      },
+      "metrics_stage": "48h"
     },
     {
       "id": "202611291026",
@@ -2956,6 +2966,21 @@
       "media_id": "18124246165946406",
       "permalink": "https://www.instagram.com/reel/DgZcMXIveMG/",
       "posted_at": "2026-12-01T07:28:02+00:00"
+    },
+    {
+      "id": "202612011026",
+      "title": "How cats drink",
+      "series": "how pets drink",
+      "bank_id": "b073",
+      "hook": "Your cat is not scooping water",
+      "fact": "A cat drinks by lifting a little column of water with the tip of its tongue, not by scooping.",
+      "narration": "Your cat is not scooping water. How do they drink then? They touch the water surface with their tongue tip and pull it up fast. It forms a little column of water. They snap their mouth shut about four times a second before it falls back.",
+      "caption": "Your cat is not scooping water. Most people think cats use their tongues like tiny ladles to scoop up water. It is actually much cooler than that. They just barely tap the surface and pull their tongue up fast. This creates a little column of water that stands up for a split second. They catch that column by closing their mouth before it falls back. They repeat this movement about four times every second. Send this to the person who wonders why their cat is such a messy drinker.\n\nFollow for a new one every day.\n\n#cats #pets #catbehavior #animalfacts #nature #aigenerated",
+      "hook_text": "YOUR CAT IS *NOT* SCOOPING",
+      "cover_text": "*CAT* DRINKING",
+      "media_id": "18079391810468980",
+      "permalink": "https://www.instagram.com/reel/DgZ0lE7hnsI/",
+      "posted_at": "2026-12-01T11:00:56+00:00"
     }
   ],
   "pending": null,
