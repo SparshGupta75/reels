@@ -2905,7 +2905,17 @@
       "cover_text": "*FIVE* KEY BUMP",
       "media_id": "17924114943461763",
       "permalink": "https://www.instagram.com/reel/DgUrEOZRwQz/",
-      "posted_at": "2026-11-29T11:01:38+00:00"
+      "posted_at": "2026-11-29T11:01:38+00:00",
+      "metrics": {
+        "views": 1337,
+        "reach": 1051,
+        "likes": 6,
+        "comments": 0,
+        "saved": 1,
+        "shares": 0,
+        "ig_reels_avg_watch_time": 7746
+      },
+      "metrics_stage": "48h"
     },
     {
       "id": "202611291401",
@@ -2920,7 +2930,17 @@
       "cover_text": "*APPLE* SECRETS",
       "media_id": "18087719234722797",
       "permalink": "https://www.instagram.com/reel/DgVDa0GBdtz/",
-      "posted_at": "2026-11-29T14:34:59+00:00"
+      "posted_at": "2026-11-29T14:34:59+00:00",
+      "metrics": {
+        "views": 134,
+        "reach": 124,
+        "likes": 1,
+        "comments": 0,
+        "saved": 0,
+        "shares": 0,
+        "ig_reels_avg_watch_time": 9186
+      },
+      "metrics_stage": "48h"
     },
     {
       "id": "202611300627",
@@ -2981,6 +3001,21 @@
       "media_id": "18079391810468980",
       "permalink": "https://www.instagram.com/reel/DgZ0lE7hnsI/",
       "posted_at": "2026-12-01T11:00:56+00:00"
+    },
+    {
+      "id": "202612011513",
+      "title": "Why Your Dog Kicks After Pooping",
+      "series": "why your dog does that",
+      "bank_id": "b075",
+      "hook": "Your dog kicks the ground to leave messages",
+      "fact": "Dogs kick the ground after pooping to spread their scent from glands in their paws.",
+      "narration": "Your dog kicks the ground to leave messages. Why do they do that? Their paw pads have scent glands that release a unique smell with every scratch. It is a way to spread their scent for other dogs to find. This is why",
+      "caption": "Dogs kick the ground after pooping. It is not about hygiene or trying to bury anything. Dogs have scent glands between the pads of their feet. When they kick the ground, they spread that scent while leaving a visual mark. It works like a sign to let other dogs know they were there. Send this to someone whose dog tears up the lawn. 🐾\n\nFollow for a new one every day.\n\n#dogbehavior #dogfacts #pawpads #petowners #animalbehavior #aigenerated",
+      "hook_text": "YOUR DOG IS *LEAVING* MESSAGES",
+      "cover_text": "*DOG* MESSAGES",
+      "media_id": "18148608064611377",
+      "permalink": "https://www.instagram.com/reel/DgaYeoxKOVn/",
+      "posted_at": "2026-12-01T16:14:35+00:00"
     }
   ],
   "pending": null,
