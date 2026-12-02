@@ -2615,7 +2615,7 @@
         "shares": 0,
         "ig_reels_avg_watch_time": 8260
       },
-      "metrics_stage": "48h"
+      "metrics_stage": "7d"
     },
     {
       "id": "202611251026",
@@ -3016,6 +3016,21 @@
       "media_id": "18148608064611377",
       "permalink": "https://www.instagram.com/reel/DgaYeoxKOVn/",
       "posted_at": "2026-12-01T16:14:35+00:00"
+    },
+    {
+      "id": "202612020627",
+      "title": "Hidden reverse switch on ceiling fans",
+      "series": "hidden switch at home",
+      "bank_id": "b081",
+      "hook": "Many ceiling fans have a small reverse switch",
+      "fact": "Many ceiling fans have a small switch that reverses them, which helps keep a room warmer in winter.",
+      "narration": "Many ceiling fans have a small reverse switch. So why does it matter?\nIn winter the blades spin opposite, pushing warm air from the ceiling down.\nIt’s like a gentle breeze that helps keep a room warmer.\nFlip the tiny switch and feel—",
+      "caption": "Ceiling fan reverse switch helps keep rooms warmer\n\nWhen you flip that tiny switch the fan blades spin the other way, pushing the warm air that gathers up near the ceiling and sending it down. It feels like a soft wind that can help keep the room warmer in winter. The switch is often a small lever on the fan – look for it next time you’re cleaning.\n\nSend this to someone who fights the cold in winter.\n\nFollow for a new one every day.\n\n#ceilingfan #homehack #wintertips #energysaving #diy #aigenerated",
+      "hook_text": "CEILING FANS HAVE A *SWITCH*",
+      "cover_text": "*SWITCH* REVERSE",
+      "media_id": "18344722543273447",
+      "permalink": "https://www.instagram.com/reel/DgcAlwChCGL/",
+      "posted_at": "2026-12-02T07:24:22+00:00"
     }
   ],
   "pending": null,
