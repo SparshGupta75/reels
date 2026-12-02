@@ -2955,7 +2955,17 @@
       "cover_text": "*SOAP* GERMS",
       "media_id": "18122388964999309",
       "permalink": "https://www.instagram.com/reel/DgW7aFrBb_i/",
-      "posted_at": "2026-11-30T08:02:53+00:00"
+      "posted_at": "2026-11-30T08:02:53+00:00",
+      "metrics": {
+        "views": 508,
+        "reach": 394,
+        "likes": 2,
+        "comments": 0,
+        "saved": 0,
+        "shares": 0,
+        "ig_reels_avg_watch_time": 8205
+      },
+      "metrics_stage": "48h"
     },
     {
       "id": "202611301026",
@@ -3031,6 +3041,21 @@
       "media_id": "18344722543273447",
       "permalink": "https://www.instagram.com/reel/DgcAlwChCGL/",
       "posted_at": "2026-12-02T07:24:22+00:00"
+    },
+    {
+      "id": "202612021026",
+      "title": "Why Plane Lights Dim",
+      "series": "why planes do that",
+      "bank_id": "b085",
+      "hook": "The Hidden Feature: look at those lights",
+      "fact": "Planes dim the cabin lights for a night landing so your eyes are ready if you need to get out in the dark.",
+      "narration": "The Hidden Feature: look at those lights. Why do they dim? Your eyes need time to adjust to the dark. If there was an emergency, you would need to see the exits more quickly without being unable to see for those first few seconds. This simple change helps...",
+      "caption": "The reason airplane cabin lights dim for landing.\n\nIt isn't just to help you sleep before you arrive. Your eyes take a while to fully adjust to dark settings. If something went wrong during a night landing, the crew wants you to be able to see straight away. It's a way to keep everyone moving. I thought they just wanted us to sleep.\n\nSave this for the next time you fly at night.\n\nFollow for a new one every day.\n\n#airtravel #flightsafety #nightflight #traveltips #aviationlife #aigenerated",
+      "hook_text": "LIGHTS DIM FOR *SAFETY*",
+      "cover_text": "*NIGHT* LANDING",
+      "media_id": "18050061626832260",
+      "permalink": "https://www.instagram.com/reel/DgckwIZSET_/",
+      "posted_at": "2026-12-02T12:40:36+00:00"
     }
   ],
   "pending": null,
