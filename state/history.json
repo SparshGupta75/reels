@@ -2690,7 +2690,7 @@
         "shares": 0,
         "ig_reels_avg_watch_time": 8054
       },
-      "metrics_stage": "48h"
+      "metrics_stage": "7d"
     },
     {
       "id": "202611261026",
@@ -3005,7 +3005,17 @@
       "cover_text": "*CAT* TALK",
       "media_id": "18124246165946406",
       "permalink": "https://www.instagram.com/reel/DgZcMXIveMG/",
-      "posted_at": "2026-12-01T07:28:02+00:00"
+      "posted_at": "2026-12-01T07:28:02+00:00",
+      "metrics": {
+        "views": 141,
+        "reach": 118,
+        "likes": 0,
+        "comments": 0,
+        "saved": 0,
+        "shares": 0,
+        "ig_reels_avg_watch_time": 4991
+      },
+      "metrics_stage": "48h"
     },
     {
       "id": "202612011026",
@@ -3081,6 +3091,21 @@
       "media_id": "18134836015801478",
       "permalink": "https://www.instagram.com/reel/DgeWW8SBkbK/",
       "posted_at": "2026-12-03T05:13:03+00:00"
+    },
+    {
+      "id": "202612031026",
+      "title": "The Reason for Escalator Side Brushes",
+      "series": "hidden safety feature",
+      "bank_id": "b086",
+      "hook": "Those escalator side brushes protect your feet",
+      "fact": "The brushes along the sides of an escalator are there to keep your shoes away from the gap.",
+      "narration": "Those escalator side brushes protect your feet. Why are they actually there? They act as a soft fence keeping your shoes and loose clothes away from the gap. If something slips between the moving step and the side panel, it can get caught. That is why",
+      "caption": "escalator side brushes I thought these were for cleaning my shoes, but they're actually a safety guard. Shoes and loose clothes can get caught between the moving steps and the side panel. The bristles are there to nudge your feet away before anything gets caught. It's a way to keep shoes and clothes from getting caught. Send this to the person who cleans their shoes on these.\n\nFollow for a new one every day.\n\n#escalator #safety #hiddenfeatures #urbanlife #engineering #aigenerated",
+      "hook_text": "BRUSHES *PROTECT* YOUR FEET",
+      "cover_text": "*SIDE* BRUSHES",
+      "media_id": "17958954129338658",
+      "permalink": "https://www.instagram.com/reel/DgfWb-fuBdY/",
+      "posted_at": "2026-12-03T14:33:00+00:00"
     }
   ],
   "pending": null,
