@@ -2640,7 +2640,7 @@
         "shares": 0,
         "ig_reels_avg_watch_time": 6731
       },
-      "metrics_stage": "48h"
+      "metrics_stage": "7d"
     },
     {
       "id": "202611251513",
@@ -2657,15 +2657,15 @@
       "permalink": "https://www.instagram.com/reel/DgLAAsWg86E/",
       "posted_at": "2026-11-25T16:52:36+00:00",
       "metrics": {
-        "views": 1273,
+        "views": 1274,
         "reach": 1081,
         "likes": 6,
         "comments": 0,
         "saved": 1,
         "shares": 1,
-        "ig_reels_avg_watch_time": 10056
+        "ig_reels_avg_watch_time": 10054
       },
-      "metrics_stage": "48h"
+      "metrics_stage": "7d"
     },
     {
       "id": "202611260627",
@@ -2980,7 +2980,17 @@
       "cover_text": "*SHAVING* HAIR MYTH",
       "media_id": "17879452206582168",
       "permalink": "https://www.instagram.com/reel/DgXjZAiobUi/",
-      "posted_at": "2026-11-30T13:52:50+00:00"
+      "posted_at": "2026-11-30T13:52:50+00:00",
+      "metrics": {
+        "views": 203,
+        "reach": 154,
+        "likes": 0,
+        "comments": 0,
+        "saved": 0,
+        "shares": 0,
+        "ig_reels_avg_watch_time": 9592
+      },
+      "metrics_stage": "48h"
     },
     {
       "id": "202612010627",
@@ -3056,6 +3066,21 @@
       "media_id": "18050061626832260",
       "permalink": "https://www.instagram.com/reel/DgckwIZSET_/",
       "posted_at": "2026-12-02T12:40:36+00:00"
+    },
+    {
+      "id": "202612030445",
+      "title": "Why your phone charges slower at the end",
+      "series": "why your phone does that",
+      "bank_id": "b054",
+      "hook": "Your phone slows down its charging on purpose",
+      "fact": "Your phone charges slower near the end on purpose, to protect the battery.",
+      "narration": "Your phone slows down its charging on purpose. Why does it do that? Shoving power into a nearly full battery can wear it out. It is like trying to pack a suitcase that is already stuffed to the brim. This trick helps protect your battery because",
+      "caption": "I wondered about my phone battery charging speed. It turns out that last little bit of power is pushed in more slowly. If your phone kept the same speed at the end, it would wear out faster. Phones hit the brakes as they get near 100 percent to keep things safe. I guess my phone is looking out for me. 🔋 Save this for the next time you think your phone is charging too slowly.\n\nFollow for a new one every day.\n\n#phone #battery #charging #smartphone #techlife #aigenerated",
+      "hook_text": "YOUR PHONE *SLOWS* DOWN",
+      "cover_text": "*SLOW* CHARGING",
+      "media_id": "18134836015801478",
+      "permalink": "https://www.instagram.com/reel/DgeWW8SBkbK/",
+      "posted_at": "2026-12-03T05:13:03+00:00"
     }
   ],
   "pending": null,
