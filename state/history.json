@@ -2715,7 +2715,7 @@
         "shares": 0,
         "ig_reels_avg_watch_time": 7528
       },
-      "metrics_stage": "48h"
+      "metrics_stage": "7d"
     },
     {
       "id": "202611261453",
@@ -2732,15 +2732,15 @@
       "permalink": "https://www.instagram.com/reel/DgNb6wJu4QL/",
       "posted_at": "2026-11-26T15:35:36+00:00",
       "metrics": {
-        "views": 1172,
-        "reach": 1039,
+        "views": 1173,
+        "reach": 1040,
         "likes": 7,
         "comments": 0,
         "saved": 0,
         "shares": 4,
-        "ig_reels_avg_watch_time": 9057
+        "ig_reels_avg_watch_time": 9051
       },
-      "metrics_stage": "48h"
+      "metrics_stage": "7d"
     },
     {
       "id": "202611270627",
@@ -3030,7 +3030,17 @@
       "cover_text": "*CAT* DRINKING",
       "media_id": "18079391810468980",
       "permalink": "https://www.instagram.com/reel/DgZ0lE7hnsI/",
-      "posted_at": "2026-12-01T11:00:56+00:00"
+      "posted_at": "2026-12-01T11:00:56+00:00",
+      "metrics": {
+        "views": 435,
+        "reach": 310,
+        "likes": 2,
+        "comments": 0,
+        "saved": 0,
+        "shares": 0,
+        "ig_reels_avg_watch_time": 8116
+      },
+      "metrics_stage": "48h"
     },
     {
       "id": "202612011513",
@@ -3045,7 +3055,17 @@
       "cover_text": "*DOG* MESSAGES",
       "media_id": "18148608064611377",
       "permalink": "https://www.instagram.com/reel/DgaYeoxKOVn/",
-      "posted_at": "2026-12-01T16:14:35+00:00"
+      "posted_at": "2026-12-01T16:14:35+00:00",
+      "metrics": {
+        "views": 118,
+        "reach": 103,
+        "likes": 0,
+        "comments": 0,
+        "saved": 0,
+        "shares": 0,
+        "ig_reels_avg_watch_time": 4886
+      },
+      "metrics_stage": "48h"
     },
     {
       "id": "202612020627",
@@ -3108,7 +3128,18 @@
       "posted_at": "2026-12-03T14:33:00+00:00"
     }
   ],
-  "pending": null,
+  "pending": {
+    "id": "202612040549",
+    "title": "Why Car Glass Breaks in Two Different Ways",
+    "series": "why glass breaks that way",
+    "bank_id": "b089",
+    "hook": "Car side windows shatter into tiny cubes on purpose",
+    "fact": "A car's side windows shatter into tiny cubes on purpose, while the windscreen cracks but stays in one piece.",
+    "narration": "Car side windows shatter into tiny cubes on purpose. Why not stay in one piece? Your front windscreen sandwiches plastic between two layers of glass so it holds together, while toughened side glass crumbles into tiny blunt pieces to help protect you from cuts. That is why",
+    "caption": "Car side windows shatter into tiny cubes for a very specific reason.\n\nYour front windscreen has two layers of glass glued to a plastic sheet, helping it crack while staying in one piece instead of collapsing inward. Meanwhile, the side windows use toughened glass designed to crumble into blunt little pieces rather than giant, sharp shards. That way, the broken glass is far less likely to cause serious cuts.\n\nSend this to the person who loves knowing how cars work.\n\nFollow for a new one every day.\n\n#carknowledge #everydaythings #temperedglass #carwindow #howitworks #aigenerated",
+    "hook_text": "CAR WINDOWS BREAK ON *PURPOSE*",
+    "cover_text": "*BROKEN* CAR GLASS"
+  },
   "followers": [
     {
       "date": "2026-10-11",
