@@ -2815,7 +2815,7 @@
         "shares": 0,
         "ig_reels_avg_watch_time": 9293
       },
-      "metrics_stage": "48h"
+      "metrics_stage": "7d"
     },
     {
       "id": "202611280627",
@@ -3130,7 +3130,17 @@
       "cover_text": "*SLOW* CHARGING",
       "media_id": "18134836015801478",
       "permalink": "https://www.instagram.com/reel/DgeWW8SBkbK/",
-      "posted_at": "2026-12-03T05:13:03+00:00"
+      "posted_at": "2026-12-03T05:13:03+00:00",
+      "metrics": {
+        "views": 125,
+        "reach": 112,
+        "likes": 0,
+        "comments": 0,
+        "saved": 0,
+        "shares": 0,
+        "ig_reels_avg_watch_time": 4439
+      },
+      "metrics_stage": "48h"
     },
     {
       "id": "202612031026",
@@ -3149,16 +3159,16 @@
     }
   ],
   "pending": {
-    "id": "202612041521",
+    "id": "202612050627",
     "title": "Why Car Glass Breaks Differently",
     "series": "why glass breaks that way",
     "bank_id": "b089",
-    "hook": "Car side windows shatter into tiny cubes",
+    "hook": "Your car windows break differently on purpose",
     "fact": "A car's side windows shatter into tiny cubes on purpose, while the windscreen cracks but stays in one piece.",
-    "narration": "Car side windows shatter into tiny cubes. Why do they do that? They are toughened to crumble into blunt pieces so sharp edges do not cut you. But your front windscreen has two layers glued to a plastic sheet to hold broken glass together, which is why...",
-    "caption": "Car side window glass shatter explained. Side windows are made from toughened glass. So if it ever breaks, it crumbles into tiny blunt pieces instead of sharp dangerous shards. The front windscreen uses a layer of plastic glued between two sheets of glass. So when something hits your windscreen, it cracks but the plastic keeps the glass together. Save this for the next time you see a broken car window on the street.\n\nFollow for a new one every day.\n\n#carfacts #automotive #carwindows #safetyglass #carhacks #aigenerated",
-    "hook_text": "SIDE WINDOWS *SHATTER* ON PURPOSE",
-    "cover_text": "*SHATTERED* GLASS"
+    "narration": "Your car windows break differently on purpose. Why is that? The front windscreen is glued to a plastic sheet inside, so it cracks but stays in one piece instead of flying apart. But your side windows use toughened glass that crumbles into tiny, blunt cubes, which is why",
+    "caption": "The reason car glass breaks differently across your vehicle comes down to two completely different designs. Your front windscreen uses two layers glued to a plastic sheet. When an impact hits it, the plastic sheet holds it together so it cracks but stays in one piece. Side windows use toughened glass that crumbles into blunt little cubes on purpose rather than dangerous jagged pieces. Send this to the person who drives you everywhere.\n\nFollow for a new one every day.\n\n#carglass #carsafety #automotivefacts #temperedglass #windshieldrepair #aigenerated",
+    "hook_text": "YOUR GLASS *BREAKS* ON PURPOSE",
+    "cover_text": "*SHATTERED* CAR GLASS"
   },
   "followers": [
     {
