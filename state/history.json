@@ -2857,15 +2857,15 @@
       "permalink": "https://www.instagram.com/reel/DgSfi4uBnkH/",
       "posted_at": "2026-11-28T14:42:26+00:00",
       "metrics": {
-        "views": 139,
+        "views": 140,
         "reach": 118,
-        "likes": 0,
+        "likes": 1,
         "comments": 0,
         "saved": 0,
         "shares": 0,
-        "ig_reels_avg_watch_time": 10091
+        "ig_reels_avg_watch_time": 10256
       },
-      "metrics_stage": "48h"
+      "metrics_stage": "7d"
     },
     {
       "id": "202611290627",
@@ -3155,20 +3155,30 @@
       "cover_text": "*SIDE* BRUSHES",
       "media_id": "17958954129338658",
       "permalink": "https://www.instagram.com/reel/DgfWb-fuBdY/",
-      "posted_at": "2026-12-03T14:33:00+00:00"
+      "posted_at": "2026-12-03T14:33:00+00:00",
+      "metrics": {
+        "views": 127,
+        "reach": 108,
+        "likes": 1,
+        "comments": 0,
+        "saved": 0,
+        "shares": 0,
+        "ig_reels_avg_watch_time": 6785
+      },
+      "metrics_stage": "48h"
     }
   ],
   "pending": {
-    "id": "202612051102",
-    "title": "Why Car Windows Break Differently",
-    "series": "why glass breaks that way",
-    "bank_id": "b089",
-    "hook": "Your car windows break differently on purpose",
-    "fact": "A car's side windows shatter into tiny cubes on purpose, while the windscreen cracks but stays in one piece.",
-    "narration": "Your car windows break differently on purpose. Why aren't they the same? The windscreen is glued to a plastic sheet, holding it together so it stays in one piece when it cracks. Side glass is toughened glass that crumbles into blunt little cubes, which is why",
-    "caption": "Car window glass breaks into tiny cubes on purpose.\n\nThe front windscreen uses two layers of glass glued to a plastic sheet. When it is hit, the surface cracks but stays in one piece because the layers hold together. Side windows are made of toughened glass. That makes them shatter into blunt little cubes rather than jagged shards.\n\nSave this for the next time you check your car's safety features.\n\nFollow for a new one every day.\n\n#carsafety #carknowledge #carglass #windshield #safetyglass #aigenerated",
-    "hook_text": "YOUR CAR WINDOWS *BREAK* DIFFERENTLY",
-    "cover_text": "*SHATTERED* GLASS"
+    "id": "202612051536",
+    "title": "Teabag Secrets",
+    "series": "Three",
+    "bank_id": null,
+    "hook": "Can you tell what this is? It's a teabag, and here are three things you didn't know about it",
+    "fact": "teabag: Squeezing a teabag into your cup releases extra tannins that make your tea taste bitter. / Adding a pinch of salt to tea reduces bitterness without making the drink taste salty. / Placing cool wet teabags over your eyes helps shrink swollen skin and reduce puffiness.",
+    "narration": "Can you tell what this is? It's a teabag, and here are three things you didn't know about it. One. Squeezing a teabag into your cup releases extra tannins that make your tea taste bitter. Two. Adding a pinch of salt to tea reduces bitterness without making the drink taste salty. Three. Placing cool wet teabags over your eyes helps shrink swollen skin and reduce puffiness. Which one surprised you most?",
+    "caption": "The secret to stopping teabag bitterness is simpler than I realized. When you squeeze a damp teabag against the side of your mug, you force concentrated tannins out of the crushed leaves directly into your water. These heavy compounds create that sharp, dry astringent taste that ruins a good cup. Letting the bag steep gently and lifting it out without pressing gives you a much smoother flavour every time. I tried adding a tiny pinch of salt once and it actually worked without changing the taste. Send this to the person who always squeezes their teabag into their cup.\n\nFollow for a new one every day.\n\n#tea #teabag #teatips #steepingtea #teatime #aigenerated",
+    "hook_text": "",
+    "cover_text": "*TEABAG* SECRETS"
   },
   "followers": [
     {
