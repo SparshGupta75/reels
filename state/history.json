@@ -2882,15 +2882,15 @@
       "permalink": "https://www.instagram.com/reel/DgUUtt4hutG/",
       "posted_at": "2026-11-29T07:46:20+00:00",
       "metrics": {
-        "views": 165,
-        "reach": 128,
+        "views": 167,
+        "reach": 129,
         "likes": 0,
         "comments": 0,
         "saved": 0,
         "shares": 0,
-        "ig_reels_avg_watch_time": 6747
+        "ig_reels_avg_watch_time": 6861
       },
-      "metrics_stage": "48h"
+      "metrics_stage": "7d"
     },
     {
       "id": "202611291026",
@@ -2907,15 +2907,15 @@
       "permalink": "https://www.instagram.com/reel/DgUrEOZRwQz/",
       "posted_at": "2026-11-29T11:01:38+00:00",
       "metrics": {
-        "views": 1337,
+        "views": 1340,
         "reach": 1051,
         "likes": 6,
         "comments": 0,
         "saved": 1,
         "shares": 0,
-        "ig_reels_avg_watch_time": 7746
+        "ig_reels_avg_watch_time": 7750
       },
-      "metrics_stage": "48h"
+      "metrics_stage": "7d"
     },
     {
       "id": "202611291401",
@@ -3169,16 +3169,16 @@
     }
   ],
   "pending": {
-    "id": "202612060627",
-    "title": "Why Car Windows Break Differently",
-    "series": "why glass breaks that way",
-    "bank_id": "b089",
-    "hook": "Car windows break two completely different ways",
-    "fact": "A car's side windows shatter into tiny cubes on purpose, while the windscreen cracks but stays in one piece.",
-    "narration": "Car windows break two completely different ways. But why the difference? Your side windows are toughened glass that crumbles into blunt little cubes. Your windscreen is actually two layers of glass glued to a plastic sheet, so it cracks but stays in one piece, which is why",
-    "caption": "Car window glass is designed to break two different ways.\n\nYour side windows are made of toughened glass. When damaged, the whole pane shatters into blunt, tiny cubes on purpose. Front windscreens work differently. They have a plastic sheet sandwiched between two layers of glass, holding the cracked pieces firmly together so the window stays in one piece if it gets struck. It feels like magic when you see it up close.\n\nSend this to the person who drives you everywhere.\n\nFollow for a new one every day.\n\n#carsafety #carknowledge #windshieldrepair #temperedglass #carglass #aigenerated",
-    "hook_text": "YOUR WINDOWS SHATTER *ON* PURPOSE",
-    "cover_text": "*CAR* GLASS"
+    "id": "202612061106",
+    "title": "Why Coins Have Ridges",
+    "series": "hidden design of money",
+    "bank_id": "b051",
+    "hook": "Coin ridges were first added to stop people shaving off metal",
+    "fact": "The ridges on the edge of some coins were first added to stop people shaving off the metal.",
+    "narration": "Coin ridges were first added to stop people shaving off metal. How did that work? Back when coins were made of real silver and gold, people trimmed the edges to keep the precious metal. Adding ridges to the rim made any trimming easy to spot, which is why",
+    "caption": "Coin ridges were designed to stop metal shaving.\n\nWhen coins were made of actual silver and gold, people trimmed the outer edge to keep the metal, and the trimmed coins could still pass as money. Adding grooved ridges around the rim made any trimming easy to spot. You can run your fingernail along the edge of some coins today to feel that same design feature.\n\nSave this for the next time you hold some spare pocket change.\n\nFollow for a new one every day.\n\n#moneyhistory #coincollecting #reedededge #coinridges #silvercoins #aigenerated",
+    "hook_text": "COIN RIDGES STOPPED *THIEVES*",
+    "cover_text": "*COIN* RIDGES"
   },
   "followers": [
     {
