@@ -3169,16 +3169,16 @@
     }
   ],
   "pending": {
-    "id": "202612061553",
-    "title": "Three Lemon Facts",
-    "series": "Three",
-    "bank_id": null,
-    "hook": "Can you tell what this is? It's a lemon, and here are three things you didn't know about it",
-    "fact": "lemon: Lemons float in water, while limes of the same size sink right to the bottom. / Lemon peel contains tiny pockets of oil that burst outward when the rind is bent. / A cold lemon yields much less juice than one warmed to room temperature before squeezing.",
-    "narration": "Can you tell what this is? It's a lemon, and here are three things you didn't know about it. One. Lemons float in water, while limes of the same size sink right to the bottom. Two. Lemon peel contains tiny pockets of oil that burst outward when the rind is bent. Three. A cold lemon yields much less juice than one warmed to room temperature before squeezing. Which one surprised you most?",
-    "caption": "The reason a lemon floats while a lime sinks comes down to density.\n\nLemons have a thick, spongy white rind full of tiny air pockets that act like a life jacket. Limes have a much thinner skin and dense pulp, so they sink straight to the bottom. I tested this in a bowl of tap water yesterday just to be sure. You also get around twenty percent more juice if you let a lemon warm up on the counter before squeezing it.\n\nSend this to the person who puts lemon in every drink.\n\nFollow for a new one every day.\n\n#lemon #citrus #lemontips #kitchentips #citrusfruit #aigenerated",
-    "hook_text": "",
-    "cover_text": "*LEMON* SECRETS"
+    "id": "202612070627",
+    "title": "Why Coins Have Ridged Edges",
+    "series": "hidden design of money",
+    "bank_id": "b051",
+    "hook": "Coin edges have ridges to stop people shaving off metal",
+    "fact": "The ridges on the edge of some coins were first added to stop people shaving off the metal.",
+    "narration": "Coin edges have ridges to stop people shaving off metal. How did that save money? When coins were made of real silver and gold, people trimmed the edges to keep precious metal before paying you. Adding those grooves made any trimmed edge easy to spot, which is why...",
+    "caption": "You might notice coin edge ridges every time you grab change.\n\nPeople used to trim small pieces of metal off the edges of real silver and gold coins before spending them. They would keep the shaved metal while passing off the smaller coin at full value. Ridges were added along the outer rim so any trimmed area would be easy to spot. That simple trick helped stop people from shaving off the metal.\n\nSave this for the next time you hold a coin in your hand.\n\nFollow for a new one every day.\n\n#money #coins #coincollecting #currencydesign #hiddenfeatures #aigenerated",
+    "hook_text": "YOUR COINS HAVE HIDDEN *RIDGES*",
+    "cover_text": "*COIN* RIDGES"
   },
   "followers": [
     {
