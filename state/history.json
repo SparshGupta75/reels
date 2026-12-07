@@ -2957,15 +2957,15 @@
       "permalink": "https://www.instagram.com/reel/DgW7aFrBb_i/",
       "posted_at": "2026-11-30T08:02:53+00:00",
       "metrics": {
-        "views": 508,
-        "reach": 394,
+        "views": 510,
+        "reach": 395,
         "likes": 2,
         "comments": 0,
         "saved": 0,
         "shares": 0,
-        "ig_reels_avg_watch_time": 8205
+        "ig_reels_avg_watch_time": 8191
       },
-      "metrics_stage": "48h"
+      "metrics_stage": "7d"
     },
     {
       "id": "202611301026",
@@ -3169,15 +3169,15 @@
     }
   ],
   "pending": {
-    "id": "202612070627",
-    "title": "Why Coins Have Ridged Edges",
+    "id": "202612071115",
+    "title": "Why Coin Edges Have Ridges",
     "series": "hidden design of money",
     "bank_id": "b051",
-    "hook": "Coin edges have ridges to stop people shaving off metal",
+    "hook": "Coin ridges were added to stop people stealing metal",
     "fact": "The ridges on the edge of some coins were first added to stop people shaving off the metal.",
-    "narration": "Coin edges have ridges to stop people shaving off metal. How did that save money? When coins were made of real silver and gold, people trimmed the edges to keep precious metal before paying you. Adding those grooves made any trimmed edge easy to spot, which is why...",
-    "caption": "You might notice coin edge ridges every time you grab change.\n\nPeople used to trim small pieces of metal off the edges of real silver and gold coins before spending them. They would keep the shaved metal while passing off the smaller coin at full value. Ridges were added along the outer rim so any trimmed area would be easy to spot. That simple trick helped stop people from shaving off the metal.\n\nSave this for the next time you hold a coin in your hand.\n\nFollow for a new one every day.\n\n#money #coins #coincollecting #currencydesign #hiddenfeatures #aigenerated",
-    "hook_text": "YOUR COINS HAVE HIDDEN *RIDGES*",
+    "narration": "Coin ridges were added to stop people stealing metal. So why are they there? People used to shave gold off smooth coin edges and keep it. Adding ridges meant trimmed coins were easy to spot, saving metal, which is why",
+    "caption": "The reason coin edges have ridges comes down to security. Back when coins were made from gold and silver, people used to clip pieces off the edges before spending them. Those shaved pieces added up over time. Adding ridges along the rim made any trimmed coins easy to spot. Check the edge of the change in your pocket today. Save this for the next time you hold spare change.\n\nFollow for a new one every day.\n\n#pocketchange #everydaydesign #coincollecting #historyfacts #moneysecrets #aigenerated",
+    "hook_text": "YOUR COINS HAVE *SECRET* RIDGES",
     "cover_text": "*COIN* RIDGES"
   },
   "followers": [
