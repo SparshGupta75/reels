@@ -3007,15 +3007,15 @@
       "permalink": "https://www.instagram.com/reel/DgZcMXIveMG/",
       "posted_at": "2026-12-01T07:28:02+00:00",
       "metrics": {
-        "views": 141,
+        "views": 143,
         "reach": 118,
         "likes": 0,
         "comments": 0,
         "saved": 0,
         "shares": 0,
-        "ig_reels_avg_watch_time": 4991
+        "ig_reels_avg_watch_time": 5217
       },
-      "metrics_stage": "48h"
+      "metrics_stage": "7d"
     },
     {
       "id": "202612011026",
@@ -3181,6 +3181,21 @@
       "media_id": "18038796218899814",
       "permalink": "https://www.instagram.com/reel/DgrZ6IqtQPA/",
       "posted_at": "2026-12-08T06:54:13+00:00"
+    },
+    {
+      "id": "202612081026",
+      "title": "Your body changes height daily",
+      "series": "your body changes daily",
+      "bank_id": "b063",
+      "hook": "You are taller when you wake up",
+      "fact": "You are about a centimetre taller when you wake up than when you go to bed.",
+      "narration": "You are taller when you wake up. Why does that happen? All day long, gravity squashes the soft pads in your back. While you lie down at night, they spread back out again. You actually lose about a centimetre by the time you go to bed, because...",
+      "caption": "Your body height morning vs evening is actually pretty wild. Throughout the day, the soft discs in your back get squashed by gravity. By the time you go to bed, you are about a centimetre shorter than when you hopped out of bed. Your back needs that time lying down to let those pads spread back out again. The difference is real.\n\nSend this to someone who is complaining about being short.\n\nFollow for a new one every day.\n\n#humanbody #spinalhealth #growthfacts #morningroutine #biologyfacts #aigenerated",
+      "hook_text": "YOU ARE *TALLER* IN THE MORNING",
+      "cover_text": "*TALLER* MORNINGS",
+      "media_id": "17977671030158160",
+      "permalink": "https://www.instagram.com/reel/Dgr2tfIpuks/",
+      "posted_at": "2026-12-08T11:05:54+00:00"
     }
   ],
   "pending": null,
