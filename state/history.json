@@ -3032,15 +3032,15 @@
       "permalink": "https://www.instagram.com/reel/DgZ0lE7hnsI/",
       "posted_at": "2026-12-01T11:00:56+00:00",
       "metrics": {
-        "views": 435,
+        "views": 436,
         "reach": 310,
         "likes": 2,
         "comments": 0,
         "saved": 0,
         "shares": 0,
-        "ig_reels_avg_watch_time": 8116
+        "ig_reels_avg_watch_time": 8095
       },
-      "metrics_stage": "48h"
+      "metrics_stage": "7d"
     },
     {
       "id": "202612011513",
@@ -3198,7 +3198,18 @@
       "posted_at": "2026-12-08T11:05:54+00:00"
     }
   ],
-  "pending": null,
+  "pending": {
+    "id": "202612081513",
+    "title": "Three Microwave Secrets",
+    "series": "Three",
+    "bank_id": null,
+    "hook": "Can you tell what this is? It's a microwave oven, and here are three things you didn't know about it",
+    "fact": "microwave oven: A microwave heats food using invisible energy waves that quickly vibrate the water inside it. / Placing food near the edge of the glass turntable warms it more evenly than in the centre. / The dark mesh pattern on the glass door blocks waves while letting you see inside.",
+    "narration": "Can you tell what this is? It's a microwave oven, and here are three things you didn't know about it. One. A microwave heats food using invisible energy waves that quickly vibrate the water inside it. Two. Placing food near the edge of the glass turntable warms it more evenly than in the centre. Three. The dark mesh pattern on the glass door blocks waves while letting you see inside. Which one surprised you most?",
+    "caption": "A microwave oven cooks food much more evenly when you place your plate near the edge of the turntable. Standard microwaves create energy waves that leave fixed warm and cool spots inside. When food sits in the exact middle, it just spins on one spot and misses the moving wave patterns. Shifting the dish two inches to the side forces it to pass through different energy zones on every turn. I tried this with leftover pasta and it actually heated through without any cold middle spot. Save this for the next time you reheat your dinner.\n\nFollow for a new one every day.\n\n#kitchenappliances #microwave #microwavetricks #kitchenhacks #reheatingfood #aigenerated",
+    "hook_text": "",
+    "cover_text": "*MICROWAVE* SECRETS"
+  },
   "followers": [
     {
       "date": "2026-10-11",
