@@ -3057,15 +3057,15 @@
       "permalink": "https://www.instagram.com/reel/DgaYeoxKOVn/",
       "posted_at": "2026-12-01T16:14:35+00:00",
       "metrics": {
-        "views": 118,
+        "views": 119,
         "reach": 103,
         "likes": 0,
         "comments": 0,
         "saved": 0,
         "shares": 0,
-        "ig_reels_avg_watch_time": 4886
+        "ig_reels_avg_watch_time": 4859
       },
-      "metrics_stage": "48h"
+      "metrics_stage": "7d"
     },
     {
       "id": "202612020627",
@@ -3199,16 +3199,16 @@
     }
   ],
   "pending": {
-    "id": "202612081513",
-    "title": "Three Microwave Secrets",
-    "series": "Three",
-    "bank_id": null,
-    "hook": "Can you tell what this is? It's a microwave oven, and here are three things you didn't know about it",
-    "fact": "microwave oven: A microwave heats food using invisible energy waves that quickly vibrate the water inside it. / Placing food near the edge of the glass turntable warms it more evenly than in the centre. / The dark mesh pattern on the glass door blocks waves while letting you see inside.",
-    "narration": "Can you tell what this is? It's a microwave oven, and here are three things you didn't know about it. One. A microwave heats food using invisible energy waves that quickly vibrate the water inside it. Two. Placing food near the edge of the glass turntable warms it more evenly than in the centre. Three. The dark mesh pattern on the glass door blocks waves while letting you see inside. Which one surprised you most?",
-    "caption": "A microwave oven cooks food much more evenly when you place your plate near the edge of the turntable. Standard microwaves create energy waves that leave fixed warm and cool spots inside. When food sits in the exact middle, it just spins on one spot and misses the moving wave patterns. Shifting the dish two inches to the side forces it to pass through different energy zones on every turn. I tried this with leftover pasta and it actually heated through without any cold middle spot. Save this for the next time you reheat your dinner.\n\nFollow for a new one every day.\n\n#kitchenappliances #microwave #microwavetricks #kitchenhacks #reheatingfood #aigenerated",
-    "hook_text": "",
-    "cover_text": "*MICROWAVE* SECRETS"
+    "id": "202612090627",
+    "title": "The Sugar High Myth",
+    "series": "parenting myth",
+    "bank_id": "b069",
+    "hook": "Sugar does not make kids hyper",
+    "fact": "Sugar doesn't actually make children hyperactive.",
+    "narration": "Sugar does not make kids hyper. Why do you see it? In tests where no one knew who had sugar, behavior was the same. Parents reported more hyper behavior when they thought sugar was served. The energy likely comes from the excitement of the situation, so",
+    "caption": "The sugar hyperactivity myth in children. In tests where neither parents nor children knew who had sugar, behavior was the same. The difference came down to parent expectation, because parents who thought their child had sugar rated them as more hyper. That energy likely comes from the excitement of the event instead. Send this to the person who blames the candy.\n\nFollow for a new one every day.\n\n#parentingfacts #foodscience #sugarhigh #parentingtips #childpsychology #aigenerated",
+    "hook_text": "SUGAR HIGHS ARE *NOT* REAL",
+    "cover_text": "*SUGAR* HIGH MYTH"
   },
   "followers": [
     {
