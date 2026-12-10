@@ -3180,7 +3180,17 @@
       "cover_text": "*COIN* RIDGES",
       "media_id": "18038796218899814",
       "permalink": "https://www.instagram.com/reel/DgrZ6IqtQPA/",
-      "posted_at": "2026-12-08T06:54:13+00:00"
+      "posted_at": "2026-12-08T06:54:13+00:00",
+      "metrics": {
+        "views": 156,
+        "reach": 117,
+        "likes": 1,
+        "comments": 0,
+        "saved": 0,
+        "shares": 0,
+        "ig_reels_avg_watch_time": 8181
+      },
+      "metrics_stage": "48h"
     },
     {
       "id": "202612081026",
@@ -3199,15 +3209,15 @@
     }
   ],
   "pending": {
-    "id": "202612100627",
+    "id": "202612101103",
     "title": "Sugar Hyperactivity Myth",
     "series": "parenting myth",
     "bank_id": "b069",
-    "hook": "Sugar does not actually make kids hyperactive",
+    "hook": "Sugar doesn't actually make your kids hyper",
     "fact": "Sugar doesn't actually make children hyperactive.",
-    "narration": "Sugar does not actually make kids hyperactive. So why do parents notice it? In careful tests where neither parents nor children knew who had sugar, behaviour was the exact same. Parents who thought their child had sugar rated them as more hyper.",
-    "caption": "Sugar does not actually make children hyperactive. In careful tests where neither parents nor children knew who had sugar, their behaviour was the same. But parents who thought their child had sugar rated them as more hyperactive. Send this to a parent who still blames the sweet treats.\n\nFollow for a new one every day.\n\n#parentingtips #childdevelopment #parentingmyths #sugarmyth #kidsnutrition #aigenerated",
-    "hook_text": "SUGAR DOES *NOT* CAUSE HYPERACTIVITY",
+    "narration": "Sugar doesn't actually make your kids hyper. So why do you see it? Careful tests show kids act the same, but parents who think their child ate sweets rate them as hyper. Party rooms feel wild from games and fun, which is why",
+    "caption": "The sugar hyperactivity idea is a myth. Controlled studies where neither parents nor children knew who got real sugar showed behaviour was the same. The chaotic energy at birthday parties comes from excitement, games, and friends, not the food. In fact, when parents thought their child had sugar, they rated their child as more hyper. Send this to a parent who still blames the candy.\n\nFollow for a new one every day.\n\n#parenting #parentingmyths #childnutrition #sugar #childbehavior #aigenerated",
+    "hook_text": "SUGAR *NEVER* MAKES KIDS HYPER",
     "cover_text": "*SUGAR* MYTH"
   },
   "followers": [
