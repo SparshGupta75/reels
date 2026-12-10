@@ -3140,7 +3140,7 @@
         "shares": 0,
         "ig_reels_avg_watch_time": 4439
       },
-      "metrics_stage": "48h"
+      "metrics_stage": "7d"
     },
     {
       "id": "202612031026",
@@ -3199,16 +3199,16 @@
     }
   ],
   "pending": {
-    "id": "202612091545",
-    "title": "Ballpoint Pen Secrets",
-    "series": "Three",
-    "bank_id": null,
-    "hook": "Can you tell what this is? It's a ballpoint pen, and here are three things you didn't know about it",
-    "fact": "ballpoint pen: The tiny hole in the pen barrel balances air pressure so the ink keeps flowing smoothly. / The hole in the pen cap helps keep an airway open if someone accidentally swallows it. / The ink inside is actually a thick paste that only turns liquid when the ball rolls.",
-    "narration": "Can you tell what this is? It's a ballpoint pen, and here are three things you didn't know about it. One. The tiny hole in the pen barrel balances air pressure so the ink keeps flowing smoothly. Two. The hole in the pen cap helps keep an airway open if someone accidentally swallows it. Three. The ink inside is actually a thick paste that only turns liquid when the ball rolls. Which one surprised you most?",
-    "caption": "The tiny hole in your ballpoint pen cap is actually a breathing vent.\n\nPen makers added that opening so air can still pass through if someone accidentally swallows or inhales the cap. People chew on pens constantly, and pen caps used to cause hundreds of emergency choking visits every year. The little hole buys critical minutes for doctors to help. Meanwhile, the hole in the side of the barrel just stops a vacuum from forming so the ink flows. I honestly never gave either hole a second thought before.\n\nSend this to the person who always chews on their pen.\n\nFollow for a new one every day.\n\n#stationery #everydayobjects #ballpointpen #pencap #penfacts #aigenerated",
-    "hook_text": "",
-    "cover_text": "*BALLPOINT* SECRETS"
+    "id": "202612100627",
+    "title": "Sugar Hyperactivity Myth",
+    "series": "parenting myth",
+    "bank_id": "b069",
+    "hook": "Sugar does not actually make kids hyperactive",
+    "fact": "Sugar doesn't actually make children hyperactive.",
+    "narration": "Sugar does not actually make kids hyperactive. So why do parents notice it? In careful tests where neither parents nor children knew who had sugar, behaviour was the exact same. Parents who thought their child had sugar rated them as more hyper.",
+    "caption": "Sugar does not actually make children hyperactive. In careful tests where neither parents nor children knew who had sugar, their behaviour was the same. But parents who thought their child had sugar rated them as more hyperactive. Send this to a parent who still blames the sweet treats.\n\nFollow for a new one every day.\n\n#parentingtips #childdevelopment #parentingmyths #sugarmyth #kidsnutrition #aigenerated",
+    "hook_text": "SUGAR DOES *NOT* CAUSE HYPERACTIVITY",
+    "cover_text": "*SUGAR* MYTH"
   },
   "followers": [
     {
