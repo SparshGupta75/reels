@@ -3219,16 +3219,16 @@
     }
   ],
   "pending": {
-    "id": "202612111537",
-    "title": "Three Microwave Secrets",
-    "series": "Three",
-    "bank_id": null,
-    "hook": "Can you tell what this is? It's a microwave oven, and here are three things you didn't know about it",
-    "fact": "microwave oven: Microwaves cook food from the outside inward, penetrating only about an inch into the food. / The rotating turntable exists because standing waves create fixed hot and cold spots in the chamber. / The metal mesh on the door blocks microwaves because the holes are smaller than the wave size.",
-    "narration": "Can you tell what this is? It's a microwave oven, and here are three things you didn't know about it. One. Microwaves cook food from the outside inward, penetrating only about an inch into the food. Two. The rotating turntable exists because standing waves create fixed hot and cold spots in the chamber. Three. The metal mesh on the door blocks microwaves because the holes are smaller than the wave size. Which one surprised you most?",
-    "caption": "The real reason your microwave leaves cold spots in food.\n\nMicrowave waves bounce off the metal walls and overlap, creating fixed peaks and troughs throughout the oven. The peaks get extremely hot while the low spots get almost zero energy, sometimes just five centimetres apart. That is the only reason ovens have a spinning plate, to drag your meal through those dead zones. Placing your dish near the outer edge of the turntable instead of dead centre gives you a much more even reheat. My leftover soup finally warms through properly.\n\nSave this for the next time you reheat dinner.\n\nFollow for a new one every day.\n\n#kitchenappliances #cookinghacks #microwavehacks #microwavecooking #leftovershack #aigenerated",
-    "hook_text": "",
-    "cover_text": "*MICROWAVE* SECRETS"
+    "id": "202612120627",
+    "title": "The Sugar Hyperactivity Myth",
+    "series": "parenting myth",
+    "bank_id": "b069",
+    "hook": "Sugar doesn't actually make children hyper",
+    "fact": "Sugar doesn't actually make children hyperactive.",
+    "narration": "Sugar doesn't actually make children hyper. Why do you notice it? In careful tests where neither parents nor kids knew who had sugar, behaviour was the same. Parents who thought their child had sugar simply rated them as more hyper, projecting their own expectations onto the excitement, proving",
+    "caption": "Sugar does not actually make children hyperactive.\n\nIn careful tests where neither parents nor children knew who had sugar, behaviour was the same. Kids who had sugar acted the same as kids who did not. In fact, parents who thought their child had sugar rated them as more hyper, influenced by their own expectations. The perceived hyperactivity may simply come from the excitement of parties, sleepovers, and holidays where treats happen to be served.\n\nSend this to anyone who blames birthday cake.\n\nFollow for a new one every day.\n\n#parenting #foodfacts #sugarmyth #parentingtips #childpsychology #aigenerated",
+    "hook_text": "YOUR KIDS' SUGAR RUSH IS *FAKE*",
+    "cover_text": "*SUGAR* RUSH"
   },
   "followers": [
     {
