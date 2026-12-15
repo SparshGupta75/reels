@@ -3216,20 +3216,24 @@
         "ig_reels_avg_watch_time": 8042
       },
       "metrics_stage": "48h"
+    },
+    {
+      "id": "202612150627",
+      "title": "The Sugar Hyperactivity Myth",
+      "series": "parenting myth",
+      "bank_id": "b069",
+      "hook": "Sugar does not make your kid hyperactive",
+      "fact": "Sugar doesn't actually make children hyperactive.",
+      "narration": "Sugar does not make your kid hyperactive. So why does it seem true? In tests where no one knew who got sugar, children's behavior was the same. Parents only rated their kids as more hyper when they thought sugar had been given. You can finally stop worrying, because",
+      "caption": "Sugar hyperactive kid myth explained. I honestly thought sugar rushes were a proven fact until I read the actual studies. In careful tests, parents who thought their child had sugar rated them as more hyper. When nobody knew who got sugar, their behavior was the exact same. It turns out parent expectations are why people think kids get wild. Send this to a parent who still panics over birthday cake.\n\nFollow for a new one every day.\n\n#parentingmyths #childnutrition #parentingfacts #sugarmyth #toddlerlife #aigenerated",
+      "hook_text": "SUGAR DOES *NOT* CAUSE HYPERACTIVITY",
+      "cover_text": "*SUGAR* MYTH",
+      "media_id": "17920309977509558",
+      "permalink": "https://www.instagram.com/reel/Dg9baRaS3QE/",
+      "posted_at": "2026-12-15T06:53:42+00:00"
     }
   ],
-  "pending": {
-    "id": "202612141600",
-    "title": "Sugar Doesn't Make Kids Hyperactive",
-    "series": "parenting myth",
-    "bank_id": "b069",
-    "hook": "Sugar doesn't make kids hyperactive",
-    "fact": "Sugar doesn't actually make children hyperactive.",
-    "narration": "Sugar doesn't make kids hyperactive. So why the belief? Double‑blind tests gave kids sugary drinks or water, nobody knew which, and their behavior was the same. It's like watching twins act identical while you think one got boost. Parents who expect sugar rate them higher, though nothing changes,",
-    "caption": "Sugar doesn't make kids hyperactive\n\nI read that when researchers gave kids soda or water without anyone knowing which was which, the kids behaved exactly the same. It’s like watching twins act identically while you think one got a secret boost. The only difference is parents who think sugar is involved tend to rate their kids as more jittery, even though nothing actually changed.\n\nSend this to the parent who swears sugar turns their kid into a tornado.\n\nFollow for a new one every day.\n\n#sugarmyth #parenting #childbehavior #hyperactivity #sciencefacts #aigenerated",
-    "hook_text": "SUGAR *DON'T* HYPERACTIVATE",
-    "cover_text": "*SUGAR* MYTH"
-  },
+  "pending": null,
   "followers": [
     {
       "date": "2026-10-11",
