@@ -3215,7 +3215,7 @@
         "shares": 1,
         "ig_reels_avg_watch_time": 8042
       },
-      "metrics_stage": "48h"
+      "metrics_stage": "7d"
     },
     {
       "id": "202612150627",
@@ -3246,6 +3246,21 @@
       "media_id": "17971358253231260",
       "permalink": "https://www.instagram.com/reel/Dg94e0URZQg/",
       "posted_at": "2026-12-15T11:07:57+00:00"
+    },
+    {
+      "id": "202612151513",
+      "title": "Tea Bag Secrets",
+      "series": "Three",
+      "bank_id": null,
+      "hook": "Can you tell what this is? It's a tea bag, and here are three things you didn't know about it",
+      "fact": "tea bag: The first tea bags were made of silk and were sent out as samples by mistake. / Most tea bags contain tiny pieces of tea leaves called dust rather than whole leaves. / Some tea bags are made with a small amount of plastic to help seal the edges together.",
+      "narration": "Can you tell what this is? It's a tea bag, and here are three things you didn't know about it. One. The first tea bags were made of silk and were sent out as samples by mistake. Two. Most tea bags contain tiny pieces of tea leaves called dust rather than whole leaves. Three. Some tea bags are made with a small amount of plastic to help seal the edges together. Which one surprised you most?",
+      "caption": "The tea bag silk origin is actually a complete accident. In 1908 a merchant sent tea samples in silk bags and customers thought they were meant for brewing. It worked so well that the design stuck and changed how we drink tea forever. This is one of those things you use daily without thinking.\n\nSend this to the person who can't start their day without a brew. ☕\n\nFollow for a new one every day.\n\n#tea #kitchen #teabag #beverage #teatime #aigenerated",
+      "hook_text": "",
+      "cover_text": "*TEABAG* SECRETS",
+      "media_id": "17995542257859017",
+      "permalink": "https://www.instagram.com/reel/Dg-alEOS6h0/",
+      "posted_at": "2026-12-15T16:05:42+00:00"
     }
   ],
   "pending": null,
