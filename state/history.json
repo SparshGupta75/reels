@@ -3190,7 +3190,7 @@
         "shares": 0,
         "ig_reels_avg_watch_time": 8181
       },
-      "metrics_stage": "48h"
+      "metrics_stage": "7d"
     },
     {
       "id": "202612081026",
@@ -3231,6 +3231,21 @@
       "media_id": "17920309977509558",
       "permalink": "https://www.instagram.com/reel/Dg9baRaS3QE/",
       "posted_at": "2026-12-15T06:53:42+00:00"
+    },
+    {
+      "id": "202612151026",
+      "title": "What Your Cat's Slow Blink Means",
+      "series": "what your cat is saying",
+      "bank_id": "b072",
+      "hook": "When your cat blinks slowly at you, it is a friendly sign",
+      "fact": "When your cat slowly blinks at you, it is a friendly sign, and blinking slowly back makes it more likely to come to you.",
+      "narration": "When your cat blinks slowly at you, it is a friendly sign. So why does it work? Blinking slowly shows friendliness, like a quiet signal across the room. When you mirror that slow blink, a study found cats are more likely to approach you because...",
+      "caption": "Here is what your cat slow blinking actually means. A study tested this by watching how cats react when people slowly blink at them. Cats were more likely to approach a stranger who slow blinked at them, and they also blinked back at owners who did the same. Slowly blinking at your cat is a friendly sign, and blinking slowly back makes it more likely to come to you. Send this to someone who owns a cat.\n\nFollow for a new one every day.\n\n#catbehaviour #catlanguage #slowblink #catcommunication #catfacts #aigenerated",
+      "hook_text": "YOUR CAT *SLOW* BLINKS",
+      "cover_text": "*SLOW* BLINK",
+      "media_id": "17971358253231260",
+      "permalink": "https://www.instagram.com/reel/Dg94e0URZQg/",
+      "posted_at": "2026-12-15T11:07:57+00:00"
     }
   ],
   "pending": null,
