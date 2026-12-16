@@ -3278,7 +3278,18 @@
       "posted_at": "2026-12-16T06:51:59+00:00"
     }
   ],
-  "pending": null,
+  "pending": {
+    "id": "202612161026",
+    "title": "Why Dogs Have Slits on Their Noses",
+    "series": "hidden design of a dog's nose",
+    "bank_id": "b076",
+    "hook": "Your dog's nose has side slits",
+    "fact": "The slits on the sides of a dog's nose let it breathe out without blowing away the smells it is sniffing.",
+    "narration": "Your dog's nose has side slits. What are they actually for? When you breathe out, you blow scents away, but a dog shoots air out through the side slits. This airflow pulls fresh odors into the front almost without a break, which is why",
+    "caption": "The dog nose side slits design is wild. Take a close look at your dog next time. Those tiny slits on the side of each nostril are actually an airflow system. When humans exhale, we push air out and scatter whatever we are trying to smell. A dog pushes exhaled air out through those side slits instead, which pulls new odors into the front. It lets them sniff almost continuously without a break. Honestly still blows my mind how much is packed onto a wet snout. Send this to the person who loves their pup.\n\nFollow for a new one every day.\n\n#dogfacts #petscience #dognose #caninesense #doganatomy #aigenerated",
+    "hook_text": "YOUR DOG'S NOSE HAS *SLITS*",
+    "cover_text": "*NOSE* SLITS"
+  },
   "followers": [
     {
       "date": "2026-10-11",
