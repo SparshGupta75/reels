@@ -3305,19 +3305,29 @@
       "cover_text": "*BACKWARDS* TONGUE",
       "media_id": "18046393202639637",
       "permalink": "https://www.instagram.com/reel/DhAAAmryR8s/",
-      "posted_at": "2026-12-16T06:51:59+00:00"
+      "posted_at": "2026-12-16T06:51:59+00:00",
+      "metrics": {
+        "views": 4,
+        "reach": 3,
+        "likes": 0,
+        "comments": 0,
+        "saved": 0,
+        "shares": 0,
+        "ig_reels_avg_watch_time": 2112
+      },
+      "metrics_stage": "48h"
     }
   ],
   "pending": {
-    "id": "202612180628",
-    "title": "Why Dog Noses Have Side Slits",
+    "id": "202612181102",
+    "title": "The Hidden Design of a Dog's Nose",
     "series": "hidden design of a dog's nose",
     "bank_id": "b076",
-    "hook": "Your dog's nose has side slits",
+    "hook": "Your dog's nose has tiny side slits",
     "fact": "The slits on the sides of a dog's nose let it breathe out without blowing away the smells it is sniffing.",
-    "narration": "Your dog's nose has side slits. What do they actually do? They vent exhaled breath sideways so it doesn't blow away whatever your pet is sniffing. Air comes in the front and goes out the sides, so they can keep sniffing almost without a break, which is why...",
-    "caption": "The reason your dog has side nose slits.\n\nTake a close look at your dog's snout next time they cuddle up. Most people think dog nostrils are just simple holes, but those curved cuts along the sides are actually an exhaust system. When humans breathe out, we push away the air right in front of us, but a dog routes old air out sideways without blowing away the smells they are sniffing. With air coming in the front and leaving through the side slits, a dog can keep sniffing almost without a break.\n\nSend this to the person who loves dogs more than anything.\n\nFollow for a new one every day.\n\n#dogbehavior #animalfacts #dognose #doganatomy #petscience #aigenerated",
-    "hook_text": "YOUR DOG HAS NOSE *SLITS*",
+    "narration": "Your dog's nose has tiny side slits. Why are they actually there? When your dog breathes out, air goes out through those side slits instead of blowing away the smells in front. That lets your dog keep sniffing almost without a break, which is why",
+    "caption": "Dog nose side slits have a hidden job. If you inspect your dog's snout up close, you will spot slits on the sides of each nostril. Air comes in through the front and goes out through those side slits when a dog breathes out. This lets the dog breathe out without blowing away the smells it is sniffing, allowing it to keep sniffing almost without a break. Send this to someone who loves dogs.\n\nFollow for a new one every day.\n\n#dogs #dognose #dogfacts #petcare #dogbiology #aigenerated",
+    "hook_text": "YOUR DOG'S NOSE HAS *SLITS*",
     "cover_text": "*NOSE* SLITS"
   },
   "followers": [
