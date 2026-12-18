@@ -3280,7 +3280,17 @@
       "cover_text": "*TEABAG* SECRETS",
       "media_id": "17995542257859017",
       "permalink": "https://www.instagram.com/reel/Dg-alEOS6h0/",
-      "posted_at": "2026-12-15T16:05:42+00:00"
+      "posted_at": "2026-12-15T16:05:42+00:00",
+      "metrics": {
+        "views": 117,
+        "reach": 103,
+        "likes": 1,
+        "comments": 0,
+        "saved": 0,
+        "shares": 0,
+        "ig_reels_avg_watch_time": 8500
+      },
+      "metrics_stage": "48h"
     },
     {
       "id": "202612160627",
@@ -3299,16 +3309,16 @@
     }
   ],
   "pending": {
-    "id": "202612171549",
-    "title": "Three Cucumber Secrets",
-    "series": "Three",
-    "bank_id": null,
-    "hook": "Can you tell what this is? It's a cucumber, and here are three things you didn't know about it",
-    "fact": "cucumber: A cucumber is ninety-six percent water, making it mostly made of trapped liquid. / The inside of a fresh cucumber can be up to twenty degrees cooler than the air around it. / Rubbing a cut end against a fresh cucumber slice creates a thick white bitter foam.",
-    "narration": "Can you tell what this is? It's a cucumber, and here are three things you didn't know about it. One. A cucumber is ninety-six percent water, making it mostly made of trapped liquid. Two. The inside of a fresh cucumber can be up to twenty degrees cooler than the air around it. Three. Rubbing a cut end against a fresh cucumber slice creates a thick white bitter foam. Which one surprised you most?",
-    "caption": "I always thought cucumbers were just another salad green, but cucumber temperature and water content surprised me.\n\nThey are actually ninety-six percent water, which is higher than almost any other solid food. Because of how they hold that moisture, the core stays up to twenty degrees cooler than the air on hot days. I tried rubbing the cut end off one yesterday and that weird white foam really appeared.\n\nSave this for the next time you prepare fresh veggies.\n\nFollow for a new one every day.\n\n#cucumber #vegetables #cucumberhacks #kitchenfacts #foodfacts #aigenerated",
-    "hook_text": "",
-    "cover_text": "*CUCUMBER* SECRETS"
+    "id": "202612180628",
+    "title": "Why Dog Noses Have Side Slits",
+    "series": "hidden design of a dog's nose",
+    "bank_id": "b076",
+    "hook": "Your dog's nose has side slits",
+    "fact": "The slits on the sides of a dog's nose let it breathe out without blowing away the smells it is sniffing.",
+    "narration": "Your dog's nose has side slits. What do they actually do? They vent exhaled breath sideways so it doesn't blow away whatever your pet is sniffing. Air comes in the front and goes out the sides, so they can keep sniffing almost without a break, which is why...",
+    "caption": "The reason your dog has side nose slits.\n\nTake a close look at your dog's snout next time they cuddle up. Most people think dog nostrils are just simple holes, but those curved cuts along the sides are actually an exhaust system. When humans breathe out, we push away the air right in front of us, but a dog routes old air out sideways without blowing away the smells they are sniffing. With air coming in the front and leaving through the side slits, a dog can keep sniffing almost without a break.\n\nSend this to the person who loves dogs more than anything.\n\nFollow for a new one every day.\n\n#dogbehavior #animalfacts #dognose #doganatomy #petscience #aigenerated",
+    "hook_text": "YOUR DOG HAS NOSE *SLITS*",
+    "cover_text": "*NOSE* SLITS"
   },
   "followers": [
     {
