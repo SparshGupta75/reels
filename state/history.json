@@ -3319,16 +3319,16 @@
     }
   ],
   "pending": {
-    "id": "202612191543",
-    "title": "Dishwasher Secrets",
-    "series": "Three",
-    "bank_id": null,
-    "hook": "Can you tell what this is? It's a dishwasher, and here are three things you didn't know about it",
-    "fact": "dishwasher: Pre-rinsing dishes before loading actually stops dishwasher detergent from working properly on food stains. / A dishwasher uses up to five times less water than washing the same load by hand. / The spinning spray arms inside have no motor and turn using water pressure alone.",
-    "narration": "Can you tell what this is? It's a dishwasher, and here are three things you didn't know about it. One. Pre-rinsing dishes before loading actually stops dishwasher detergent from working properly on food stains. Two. A dishwasher uses up to five times less water than washing the same load by hand. Three. The spinning spray arms inside have no motor and turn using water pressure alone. Which one surprised you most?",
-    "caption": "The dishwasher pre rinsing mistake that leaves dishes dirty.\n\nI stopped rinsing my plates before loading them after finding out how dishwasher detergent actually works. Modern detergents have enzymes that need food proteins to latch onto, or they just get washed straight down the drain without doing anything. Modern dishwashers also have sensors that measure how dirty the water is. If your plates look clean at the start, the machine runs a shorter, cooler cycle and you end up with cloudy glasses. Scraping the solid food into the bin is all you really need to do.\n\nSend this to the person who washes every plate before putting it in the machine.\n\nFollow for a new one every day.\n\n#appliances #kitchenhacks #dishwasher #dishwashing #cleaningtips #aigenerated",
-    "hook_text": "",
-    "cover_text": "*DISHWASHER* SECRETS"
+    "id": "202612200627",
+    "title": "Why Dogs Have Slits on Their Noses",
+    "series": "hidden design of a dog's nose",
+    "bank_id": "b076",
+    "hook": "Your dog's nose has tiny side slits",
+    "fact": "The slits on the sides of a dog's nose let it breathe out without blowing away the smells it is sniffing.",
+    "narration": "Your dog's nose has tiny side slits. Why are they even there? When your dog breathes out, air shoots sideways through those vents instead of forward. That acts like a tiny exhaust pipe, keeping scents in place without blowing them away, so",
+    "caption": "The secret reason dog nose slits exist. I always thought those little grooves on the side of a pup's snout were just random skin folds. But they actually work like tiny exhaust vents. When a dog breathes in, air rushes through the front holes, and when they exhale, the air pushes out sideways so it does not blow away the scent trail on the ground. It lets them smell without interrupting the trail. Send this to the person who loves dogs more than anyone.\n\nFollow for a new one every day.\n\n#dogs #dogfacts #dognose #dogsniffing #caninefacts #aigenerated",
+    "hook_text": "YOUR DOG HAS *NOSE* SLITS",
+    "cover_text": "*NOSE* SLITS"
   },
   "followers": [
     {
