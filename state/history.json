@@ -3232,15 +3232,15 @@
       "permalink": "https://www.instagram.com/reel/Dg9baRaS3QE/",
       "posted_at": "2026-12-15T06:53:42+00:00",
       "metrics": {
-        "views": 141,
-        "reach": 108,
+        "views": 143,
+        "reach": 109,
         "likes": 0,
         "comments": 0,
         "saved": 0,
         "shares": 0,
-        "ig_reels_avg_watch_time": 7602
+        "ig_reels_avg_watch_time": 7548
       },
-      "metrics_stage": "48h"
+      "metrics_stage": "7d"
     },
     {
       "id": "202612151026",
@@ -3257,15 +3257,15 @@
       "permalink": "https://www.instagram.com/reel/Dg94e0URZQg/",
       "posted_at": "2026-12-15T11:07:57+00:00",
       "metrics": {
-        "views": 105,
-        "reach": 90,
+        "views": 108,
+        "reach": 91,
         "likes": 2,
         "comments": 0,
         "saved": 0,
         "shares": 0,
-        "ig_reels_avg_watch_time": 5268
+        "ig_reels_avg_watch_time": 5231
       },
-      "metrics_stage": "48h"
+      "metrics_stage": "7d"
     },
     {
       "id": "202612151513",
@@ -3316,20 +3316,24 @@
         "ig_reels_avg_watch_time": 2112
       },
       "metrics_stage": "48h"
+    },
+    {
+      "id": "202612221111",
+      "title": "The Body Heat Myth",
+      "series": "body myth",
+      "bank_id": "b070",
+      "hook": "You don't lose most of your body heat through your head",
+      "fact": "You don't lose most of your body heat through your head.",
+      "narration": "You don't lose most of your body heat through your head. Why? It is about the same rate as any other uncovered patch of skin. The myth came from a test where only the head was left bare, so heat escaped from that single spot.",
+      "caption": "The head heat myth is simply a misunderstanding of how we dress. It turned out the head does not lose heat any faster than the arms or legs. This idea came from a test in which people wore heavy suits but left their heads uncovered. I feel a bit silly for bundling my hair while wearing thin leggings now.\n\nFollow for a new one every day.\n\n#bodyheat #wintergear #mythbusting #stayingwarm #humanbody #aigenerated",
+      "hook_text": "YOUR HEAD *LOSES* LESS HEAT",
+      "cover_text": "*HEAD* HEAT MYTH",
+      "media_id": "18170122504493323",
+      "permalink": "https://www.instagram.com/reel/DhQAB1MB_1A/",
+      "posted_at": "2026-12-22T12:00:11+00:00"
     }
   ],
-  "pending": {
-    "id": "202612220627",
-    "title": "Hidden Design of a Dog's Nose",
-    "series": "hidden design of a dog's nose",
-    "bank_id": "b076",
-    "hook": "Dogs have side slits on their noses",
-    "fact": "The slits on the sides of a dog's nose let it breathe out without blowing away the smells it is sniffing.",
-    "narration": "Dogs have side slits on their noses. So how does that help? Air comes in through the front and escapes out the side slits, letting the scent remain without being blown away while they breathe. Dogs have side slits on their noses...",
-    "caption": "Dog nose side slits help with scents. When a dog sniffs, air comes in through the front and slides out the side slits, so the smell is not blown away. Those slits let them breathe without blowing the scent away, letting them keep sniffing almost without a break. You can see the openings right beside the tip of a dog's nose. Send this to the friend who thinks dogs just have regular noses.\n\nFollow for a new one every day.\n\n#dogs #canine #sniffing #noseslits #dogbiology #aigenerated",
-    "hook_text": "DOGS HAVE *SIDE* SLITS",
-    "cover_text": "*SIDE* SLITS"
-  },
+  "pending": null,
   "followers": [
     {
       "date": "2026-10-11",
