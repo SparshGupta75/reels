@@ -3333,7 +3333,18 @@
       "posted_at": "2026-12-22T12:00:11+00:00"
     }
   ],
-  "pending": null,
+  "pending": {
+    "id": "202612221513",
+    "title": "Peanut Facts",
+    "series": "Three",
+    "bank_id": null,
+    "hook": "Can you tell what this is? It's a peanut, and here are three things you didn't know about it",
+    "fact": "peanut: Peanut plants push their developing pods into the soil to grow underground. / Peanuts are actually legumes, putting them in the same plant family as peas. / It takes more than five hundred individual peanuts to make one jar of peanut butter.",
+    "narration": "Can you tell what this is? It's a peanut, and here are three things you didn't know about it. One. Peanut plants push their developing pods into the soil to grow underground. Two. Peanuts are actually legumes, putting them in the same plant family as peas. Three. It takes more than five hundred individual peanuts to make one jar of peanut butter. Which one surprised you most?",
+    "caption": "Peanuts growing underground caught me completely off guard when I first looked into it.\n\nAfter yellow flowers bloom above ground, the plant stem bends downward and actually pushes itself deep into the soil. That's where the actual pods mature in total darkness over several months. It takes around 540 individual peanuts just to fill one 16-ounce jar of peanut butter. I honestly had no idea how much work went into a single sandwich spread. 🥜\n\nSave this for the next time you open a jar of peanut butter.\n\nFollow for a new one every day.\n\n#peanut #foodfacts #peanutbutter #growingpeanuts #legumes #aigenerated",
+    "hook_text": "",
+    "cover_text": "*PEANUT* SECRETS"
+  },
   "followers": [
     {
       "date": "2026-10-11",
