@@ -3307,15 +3307,15 @@
       "permalink": "https://www.instagram.com/reel/DhAAAmryR8s/",
       "posted_at": "2026-12-16T06:51:59+00:00",
       "metrics": {
-        "views": 4,
-        "reach": 3,
+        "views": 6,
+        "reach": 4,
         "likes": 0,
         "comments": 0,
         "saved": 0,
         "shares": 0,
-        "ig_reels_avg_watch_time": 2112
+        "ig_reels_avg_watch_time": 2454
       },
-      "metrics_stage": "48h"
+      "metrics_stage": "7d"
     },
     {
       "id": "202612221111",
@@ -3346,6 +3346,21 @@
       "media_id": "18094716986249440",
       "permalink": "https://www.instagram.com/reel/DhSByvnS0h0/",
       "posted_at": "2026-12-23T06:53:53+00:00"
+    },
+    {
+      "id": "202612231026",
+      "title": "Dog Paw Sweat",
+      "series": "how pets keep cool",
+      "bank_id": "b078",
+      "hook": "Your dog's paw pads are for sweating",
+      "fact": "Dogs sweat mostly through the pads of their paws.",
+      "narration": "Your dog's paw pads are for sweating. So why does it work? They have very few sweat glands on their skin, so the pads of their paws do the heavy lifting. While they mainly pant to stay cool, you can see little damp prints because",
+      "caption": "dog paw sweat prints\n\nDogs have very few cooling spots on their skin. They mainly rely on panting and the pads of their paws to keep their temperature down. If it is a hot day, you might see dark wet spots on the ground after they walk across. I thought it was just water from a bowl.\n\nSave this for the next time you see wet marks on the floor. 🐾\n\nFollow for a new one every day.\n\n#doghealth #petcare #pawpads #dogbiology #summerpets #aigenerated",
+      "hook_text": "YOUR DOG'S PAWS ARE *SWEATY*",
+      "cover_text": "*SWEATY* PAWS",
+      "media_id": "18059036966596764",
+      "permalink": "https://www.instagram.com/reel/DhSgW0LNr--/",
+      "posted_at": "2026-12-23T11:21:05+00:00"
     }
   ],
   "pending": null,
