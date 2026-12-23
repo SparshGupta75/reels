@@ -3282,15 +3282,15 @@
       "permalink": "https://www.instagram.com/reel/Dg-alEOS6h0/",
       "posted_at": "2026-12-15T16:05:42+00:00",
       "metrics": {
-        "views": 117,
-        "reach": 103,
+        "views": 119,
+        "reach": 104,
         "likes": 1,
         "comments": 0,
         "saved": 0,
         "shares": 0,
-        "ig_reels_avg_watch_time": 8500
+        "ig_reels_avg_watch_time": 8471
       },
-      "metrics_stage": "48h"
+      "metrics_stage": "7d"
     },
     {
       "id": "202612160627",
@@ -3331,20 +3331,24 @@
       "media_id": "18170122504493323",
       "permalink": "https://www.instagram.com/reel/DhQAB1MB_1A/",
       "posted_at": "2026-12-22T12:00:11+00:00"
+    },
+    {
+      "id": "202612230627",
+      "title": "Hidden Design of a Dog's Nose",
+      "series": "hidden design of a dog's nose",
+      "bank_id": "b076",
+      "hook": "Dog noses have side slits",
+      "fact": "The slits on the sides of a dog's nose let it breathe out without blowing away the smells it is sniffing.",
+      "narration": "Dog noses have side slits. So how does that work? Air comes in front, then exits side openings, without blowing away smells while the dog keeps breathing. It lets the smell stay around, so your pup can keep sniffing almost without a break.",
+      "caption": "dog nose side slits\n\nI just learned that the tiny slits on the sides of a dog’s nose let it breathe out without blowing away the smells it’s sniffing. Air comes in the front and exits those side openings, so it doesn't blow away the smells while the dog keeps breathing. It lets the smell hang around, so your pup can keep sniffing almost without a break.\n\nSend this to a friend who says their dog “just smells everything”.\n\nFollow for a new one every day.\n\n#dogs #canine #nose #sniffing #anatomy #aigenerated",
+      "hook_text": "DOG NOSES HAVE *SLITS*",
+      "cover_text": "*SLITS* NOSE",
+      "media_id": "18094716986249440",
+      "permalink": "https://www.instagram.com/reel/DhSByvnS0h0/",
+      "posted_at": "2026-12-23T06:53:53+00:00"
     }
   ],
-  "pending": {
-    "id": "202612221513",
-    "title": "Peanut Facts",
-    "series": "Three",
-    "bank_id": null,
-    "hook": "Can you tell what this is? It's a peanut, and here are three things you didn't know about it",
-    "fact": "peanut: Peanut plants push their developing pods into the soil to grow underground. / Peanuts are actually legumes, putting them in the same plant family as peas. / It takes more than five hundred individual peanuts to make one jar of peanut butter.",
-    "narration": "Can you tell what this is? It's a peanut, and here are three things you didn't know about it. One. Peanut plants push their developing pods into the soil to grow underground. Two. Peanuts are actually legumes, putting them in the same plant family as peas. Three. It takes more than five hundred individual peanuts to make one jar of peanut butter. Which one surprised you most?",
-    "caption": "Peanuts growing underground caught me completely off guard when I first looked into it.\n\nAfter yellow flowers bloom above ground, the plant stem bends downward and actually pushes itself deep into the soil. That's where the actual pods mature in total darkness over several months. It takes around 540 individual peanuts just to fill one 16-ounce jar of peanut butter. I honestly had no idea how much work went into a single sandwich spread. 🥜\n\nSave this for the next time you open a jar of peanut butter.\n\nFollow for a new one every day.\n\n#peanut #foodfacts #peanutbutter #growingpeanuts #legumes #aigenerated",
-    "hook_text": "",
-    "cover_text": "*PEANUT* SECRETS"
-  },
+  "pending": null,
   "followers": [
     {
       "date": "2026-10-11",
