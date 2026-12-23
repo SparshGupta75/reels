@@ -3363,7 +3363,18 @@
       "posted_at": "2026-12-23T11:21:05+00:00"
     }
   ],
-  "pending": null,
+  "pending": {
+    "id": "202612231513",
+    "title": "Why You Should Never Keep Milk in the Fridge Door",
+    "series": "food storage mistake",
+    "bank_id": "b082",
+    "hook": "Your fridge door is ruining your milk",
+    "fact": "The fridge door is the warmest part of the fridge, so it is the worst place to keep milk.",
+    "narration": "Your fridge door is ruining your milk. So why does this happen? Every time you open it, warm air hits the door first, creating a constant temperature roller coaster. Storing milk on an inside shelf keeps it fresh longer, which is why...",
+    "caption": "The fridge door milk mistake is something almost everyone makes.\n\nThe door is actually the warmest section of your entire fridge. Every time you open it, cold air escapes and warm room air hits those shelves first. That constant warming makes dairy spoil faster than it should. Keep your milk on an inside shelf where the temperature stays steady, and save the door for sauces and drinks.\n\nSend this to the person who keeps their milk in the door.\n\nFollow for a new one every day.\n\n#foodstorage #kitchenhacks #milkstorage #fridgehacks #kitchenmistakes #aigenerated",
+    "hook_text": "YOUR *DOOR* KILLS YOUR MILK",
+    "cover_text": "*FRIDGE* DOOR"
+  },
   "followers": [
     {
       "date": "2026-10-11",
