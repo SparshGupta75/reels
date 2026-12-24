@@ -3364,15 +3364,15 @@
     }
   ],
   "pending": {
-    "id": "202612240627",
-    "title": "The Hidden Safety Feature on Jar Lids",
+    "id": "202612241110",
+    "title": "The Jar Lid Safety Button",
     "series": "hidden safety feature",
     "bank_id": "b087",
-    "hook": "Your glass jar lid has a little button in the middle",
+    "hook": "Jar lids have a little button",
     "fact": "The little button in the middle of a jar lid tells you whether the jar has been opened.",
-    "narration": "Your glass jar lid has a little button in the middle. So how does it work? The jar is sealed with low pressure inside, pulling the center button down. If it pops up or clicks, air got inside and the seal was broken. That is why",
-    "caption": "The little button in the middle of a jar lid tells you whether the jar has been opened. The jar is sealed with low pressure inside, which pulls the button downward. If the seal is broken, air gets in and the button pops up or clicks. Check the top of a jar to make sure the seal is intact. 🫙 Send this to the person who checks their groceries.\n\nFollow for a new one every day.\n\n#jar #foodsafety #pantryhacks #groceryshopping #kitchensafety #aigenerated",
-    "hook_text": "YOUR JAR'S *SAFETY* BUTTON",
+    "narration": "Jar lids have a little button. How does it work? Low pressure inside the sealed jar pulls the metal center down flat. If that tiny circle clicks under your thumb, outside air got in, meaning your jar has been opened.",
+    "caption": "The jar lid button tells you whether your jar has been opened.\n\nA jar is sealed with low pressure inside, which pulls the little metal circle inward until it sits down. The moment the seal is broken or someone opens the lid, outside air gets in and the center clicks or pops upward. Next time you grab a jar from the pantry or supermarket shelf, check the center to make sure it stays down and does not click.\n\nSave this for the next time you go grocery shopping.\n\nFollow for a new one every day.\n\n#foodsafety #kitchenhacks #jarlid #foodstorage #pantrytips #aigenerated",
+    "hook_text": "YOUR JAR HAS A *BUTTON*",
     "cover_text": "*SAFETY* BUTTON"
   },
   "followers": [
