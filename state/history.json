@@ -3364,16 +3364,16 @@
     }
   ],
   "pending": {
-    "id": "202612231513",
-    "title": "Why You Should Never Keep Milk in the Fridge Door",
-    "series": "food storage mistake",
-    "bank_id": "b082",
-    "hook": "Your fridge door is ruining your milk",
-    "fact": "The fridge door is the warmest part of the fridge, so it is the worst place to keep milk.",
-    "narration": "Your fridge door is ruining your milk. So why does this happen? Every time you open it, warm air hits the door first, creating a constant temperature roller coaster. Storing milk on an inside shelf keeps it fresh longer, which is why...",
-    "caption": "The fridge door milk mistake is something almost everyone makes.\n\nThe door is actually the warmest section of your entire fridge. Every time you open it, cold air escapes and warm room air hits those shelves first. That constant warming makes dairy spoil faster than it should. Keep your milk on an inside shelf where the temperature stays steady, and save the door for sauces and drinks.\n\nSend this to the person who keeps their milk in the door.\n\nFollow for a new one every day.\n\n#foodstorage #kitchenhacks #milkstorage #fridgehacks #kitchenmistakes #aigenerated",
-    "hook_text": "YOUR *DOOR* KILLS YOUR MILK",
-    "cover_text": "*FRIDGE* DOOR"
+    "id": "202612240627",
+    "title": "The Hidden Safety Feature on Jar Lids",
+    "series": "hidden safety feature",
+    "bank_id": "b087",
+    "hook": "Your glass jar lid has a little button in the middle",
+    "fact": "The little button in the middle of a jar lid tells you whether the jar has been opened.",
+    "narration": "Your glass jar lid has a little button in the middle. So how does it work? The jar is sealed with low pressure inside, pulling the center button down. If it pops up or clicks, air got inside and the seal was broken. That is why",
+    "caption": "The little button in the middle of a jar lid tells you whether the jar has been opened. The jar is sealed with low pressure inside, which pulls the button downward. If the seal is broken, air gets in and the button pops up or clicks. Check the top of a jar to make sure the seal is intact. 🫙 Send this to the person who checks their groceries.\n\nFollow for a new one every day.\n\n#jar #foodsafety #pantryhacks #groceryshopping #kitchensafety #aigenerated",
+    "hook_text": "YOUR JAR'S *SAFETY* BUTTON",
+    "cover_text": "*SAFETY* BUTTON"
   },
   "followers": [
     {
@@ -3422,6 +3422,7 @@
     "b009",
     "b011",
     "b056",
+    "b082",
     "t19",
     "t25",
     "t29",
