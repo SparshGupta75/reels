@@ -3380,20 +3380,30 @@
       "cover_text": "*SWEATY* PAWS",
       "media_id": "18059036966596764",
       "permalink": "https://www.instagram.com/reel/DhSgW0LNr--/",
-      "posted_at": "2026-12-23T11:21:05+00:00"
+      "posted_at": "2026-12-23T11:21:05+00:00",
+      "metrics": {
+        "views": 40,
+        "reach": 33,
+        "likes": 0,
+        "comments": 0,
+        "saved": 0,
+        "shares": 0,
+        "ig_reels_avg_watch_time": 5712
+      },
+      "metrics_stage": "48h"
     }
   ],
   "pending": {
-    "id": "202612251109",
-    "title": "Jar Lid Safety Button",
-    "series": "hidden safety feature",
-    "bank_id": "b087",
-    "hook": "That bump on your jar lid protects you",
-    "fact": "The little button in the middle of a jar lid tells you whether the jar has been opened.",
-    "narration": "That bump on your jar lid protects you. How does it work? The jar is sealed with low pressure inside. That pulls the thin metal centre down flat like a plunger. If air leaks in, the middle pops up with a sharp click, which proves",
-    "caption": "The jar lid button shows if a seal is broken. I thought the pop was just for fun, but it is physics. When a jar is sealed, the low pressure inside pulls the metal dome downward. This pressure keeps the centre flat. If air gets in, the seal breaks and the button pops up. If that metal clicks when you press it, the seal was broken. Send this to someone who should check the seal before cooking.\n\nFollow for a new one every day.\n\n#kitchensafety #foodhacks #jarlid #safetybutton #foodsafetytips #aigenerated",
-    "hook_text": "YOUR JAR LID *BUTTON* WARNS",
-    "cover_text": "*JAR* LID BUTTON"
+    "id": "202612251551",
+    "title": "Lightbulb Facts",
+    "series": "Three",
+    "bank_id": null,
+    "hook": "Can you tell what this is? It's a lightbulb, and here are three things you didn't know about it",
+    "fact": "lightbulb: Only ten percent of the electricity used by an old bulb makes light while the rest is heat. / The thin metal wire inside a bulb is made to survive heat that would melt steel. / Most lightbulbs are filled with a special gas to stop the metal wire from burning up.",
+    "narration": "Can you tell what this is? It's a lightbulb, and here are three things you didn't know about it. One. Only ten percent of the electricity used by an old bulb makes light while the rest is heat. Two. The thin metal wire inside a bulb is made to survive heat that would melt steel. Three. Most lightbulbs are filled with a special gas to stop the metal wire from burning up. Which one surprised you most?",
+    "caption": "The lightbulb heat waste explains why those old lamps get so hot to the touch. 💡\n\nIt turns out those bulbs are actually better at being heaters than light sources. Only about ten percent of the electricity they use becomes visible light. The other ninety percent is just wasted as heat, which is why we switched to newer versions.\n\nSave this for the next time you shop for lighting.\n\nFollow for a new one every day.\n\n#lightbulb #lighting #electricity #energy #homelighting #aigenerated",
+    "hook_text": "",
+    "cover_text": "*LIGHTBULB* SECRETS"
   },
   "followers": [
     {
