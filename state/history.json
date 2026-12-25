@@ -3355,7 +3355,17 @@
       "cover_text": "*SLITS* NOSE",
       "media_id": "18094716986249440",
       "permalink": "https://www.instagram.com/reel/DhSByvnS0h0/",
-      "posted_at": "2026-12-23T06:53:53+00:00"
+      "posted_at": "2026-12-23T06:53:53+00:00",
+      "metrics": {
+        "views": 4,
+        "reach": 4,
+        "likes": 0,
+        "comments": 0,
+        "saved": 0,
+        "shares": 0,
+        "ig_reels_avg_watch_time": 5680
+      },
+      "metrics_stage": "48h"
     },
     {
       "id": "202612231026",
@@ -3374,16 +3384,16 @@
     }
   ],
   "pending": {
-    "id": "202612250627",
-    "title": "The Jar Lid Button Safety Feature",
+    "id": "202612251109",
+    "title": "Jar Lid Safety Button",
     "series": "hidden safety feature",
     "bank_id": "b087",
-    "hook": "That button in the middle of your jar lid tells you if it has been opened",
+    "hook": "That bump on your jar lid protects you",
     "fact": "The little button in the middle of a jar lid tells you whether the jar has been opened.",
-    "narration": "That button in the middle of your jar lid tells you if it has been opened. So how does it work? Jars are sealed with low pressure inside. This pulls the button down. If it pops up or clicks, air got inside, meaning...",
-    "caption": "That little button in the middle of a jar lid tells you whether the jar has been opened.\n\nJars are sealed with low pressure inside, which pulls the button down flat. If it pops up or clicks, air got in and the seal was broken. Check the button in the middle of your jar lid before opening standard jars.\n\nSave this for the next time you go grocery shopping.\n\nFollow for a new one every day.\n\n#foodsafety #kitchenhacks #jarlid #safetybutton #kitchenfacts #aigenerated",
-    "hook_text": "YOUR JAR HAS A *SAFETY* BUTTON",
-    "cover_text": "*SAFETY* BUTTON"
+    "narration": "That bump on your jar lid protects you. How does it work? The jar is sealed with low pressure inside. That pulls the thin metal centre down flat like a plunger. If air leaks in, the middle pops up with a sharp click, which proves",
+    "caption": "The jar lid button shows if a seal is broken. I thought the pop was just for fun, but it is physics. When a jar is sealed, the low pressure inside pulls the metal dome downward. This pressure keeps the centre flat. If air gets in, the seal breaks and the button pops up. If that metal clicks when you press it, the seal was broken. Send this to someone who should check the seal before cooking.\n\nFollow for a new one every day.\n\n#kitchensafety #foodhacks #jarlid #safetybutton #foodsafetytips #aigenerated",
+    "hook_text": "YOUR JAR LID *BUTTON* WARNS",
+    "cover_text": "*JAR* LID BUTTON"
   },
   "followers": [
     {
