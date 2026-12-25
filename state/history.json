@@ -3374,15 +3374,15 @@
     }
   ],
   "pending": {
-    "id": "202612241548",
-    "title": "The Jar Lid Safety Button",
+    "id": "202612250627",
+    "title": "The Jar Lid Button Safety Feature",
     "series": "hidden safety feature",
     "bank_id": "b087",
-    "hook": "Your jar lid has a little safety button",
+    "hook": "That button in the middle of your jar lid tells you if it has been opened",
     "fact": "The little button in the middle of a jar lid tells you whether the jar has been opened.",
-    "narration": "Your jar lid has a little safety button. So how does it work? Low pressure inside the sealed jar pulls the metal center down. If someone opens it, air gets in with a click. Be sure to check yours, because...",
-    "caption": "The jar lid button shows if the jar has been opened before buying.\n\nThe jar is sealed with low pressure inside, which pulls the metal button down tight. If someone opens the jar or the seal breaks, air gets in and pops the button up with a click. If you can push the button down and hear a clicking sound before opening a new jar, the seal was already broken.\n\nSave this for the next time you go grocery shopping.\n\nFollow for a new one every day.\n\n#foodsafety #kitchenhacks #jarlid #groceryshopping #kitchenfacts #aigenerated",
-    "hook_text": "YOUR JAR'S *HIDDEN* SAFETY BUTTON",
+    "narration": "That button in the middle of your jar lid tells you if it has been opened. So how does it work? Jars are sealed with low pressure inside. This pulls the button down. If it pops up or clicks, air got inside, meaning...",
+    "caption": "That little button in the middle of a jar lid tells you whether the jar has been opened.\n\nJars are sealed with low pressure inside, which pulls the button down flat. If it pops up or clicks, air got in and the seal was broken. Check the button in the middle of your jar lid before opening standard jars.\n\nSave this for the next time you go grocery shopping.\n\nFollow for a new one every day.\n\n#foodsafety #kitchenhacks #jarlid #safetybutton #kitchenfacts #aigenerated",
+    "hook_text": "YOUR JAR HAS A *SAFETY* BUTTON",
     "cover_text": "*SAFETY* BUTTON"
   },
   "followers": [
