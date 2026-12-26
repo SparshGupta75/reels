@@ -3394,16 +3394,16 @@
     }
   ],
   "pending": {
-    "id": "202612251551",
-    "title": "Lightbulb Facts",
-    "series": "Three",
-    "bank_id": null,
-    "hook": "Can you tell what this is? It's a lightbulb, and here are three things you didn't know about it",
-    "fact": "lightbulb: Only ten percent of the electricity used by an old bulb makes light while the rest is heat. / The thin metal wire inside a bulb is made to survive heat that would melt steel. / Most lightbulbs are filled with a special gas to stop the metal wire from burning up.",
-    "narration": "Can you tell what this is? It's a lightbulb, and here are three things you didn't know about it. One. Only ten percent of the electricity used by an old bulb makes light while the rest is heat. Two. The thin metal wire inside a bulb is made to survive heat that would melt steel. Three. Most lightbulbs are filled with a special gas to stop the metal wire from burning up. Which one surprised you most?",
-    "caption": "The lightbulb heat waste explains why those old lamps get so hot to the touch. 💡\n\nIt turns out those bulbs are actually better at being heaters than light sources. Only about ten percent of the electricity they use becomes visible light. The other ninety percent is just wasted as heat, which is why we switched to newer versions.\n\nSave this for the next time you shop for lighting.\n\nFollow for a new one every day.\n\n#lightbulb #lighting #electricity #energy #homelighting #aigenerated",
-    "hook_text": "",
-    "cover_text": "*LIGHTBULB* SECRETS"
+    "id": "202612260627",
+    "title": "The Jar Lid Safety Button",
+    "series": "hidden safety feature",
+    "bank_id": "b087",
+    "hook": "Your jar lid tells if it has been opened",
+    "fact": "The little button in the middle of a jar lid tells you whether the jar has been opened.",
+    "narration": "Your jar lid tells if it has been opened. How does that button work? Low pressure inside the sealed jar pulls the metal disc down. If you press it and hear a click, air got inside, proving the seal was broken...",
+    "caption": "That little jar lid safety button is there for a reason. When jars are sealed, low pressure inside pulls that center metal circle down. The moment someone opens the jar, air gets in and the seal is broken, allowing the button to pop up or click. I check the center in the store aisle now to make sure it does not click. Save this for the next time you go grocery shopping.\n\nFollow for a new one every day.\n\n#foodsafety #kitchenhacks #jarlid #groceryshopping #packagingdesign #aigenerated",
+    "hook_text": "YOUR JAR HAS A *BUTTON*",
+    "cover_text": "*LID* SAFETY BUTTON"
   },
   "followers": [
     {
