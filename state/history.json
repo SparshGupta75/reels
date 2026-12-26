@@ -3394,16 +3394,16 @@
     }
   ],
   "pending": {
-    "id": "202612260627",
-    "title": "The Jar Lid Safety Button",
+    "id": "202612261105",
+    "title": "Jar Lid Safety Button",
     "series": "hidden safety feature",
     "bank_id": "b087",
-    "hook": "Your jar lid tells if it has been opened",
+    "hook": "That small button on your jar lid tells you if it has been opened",
     "fact": "The little button in the middle of a jar lid tells you whether the jar has been opened.",
-    "narration": "Your jar lid tells if it has been opened. How does that button work? Low pressure inside the sealed jar pulls the metal disc down. If you press it and hear a click, air got inside, proving the seal was broken...",
-    "caption": "That little jar lid safety button is there for a reason. When jars are sealed, low pressure inside pulls that center metal circle down. The moment someone opens the jar, air gets in and the seal is broken, allowing the button to pop up or click. I check the center in the store aisle now to make sure it does not click. Save this for the next time you go grocery shopping.\n\nFollow for a new one every day.\n\n#foodsafety #kitchenhacks #jarlid #groceryshopping #packagingdesign #aigenerated",
-    "hook_text": "YOUR JAR HAS A *BUTTON*",
-    "cover_text": "*LID* SAFETY BUTTON"
+    "narration": "That small button on your jar lid tells you if it has been opened. So why does it work? Low pressure inside the sealed jar pulls the button down. If it clicks or stays raised, air got in and the seal was broken, so press down on...",
+    "caption": "The button on a jar lid shows if it has been opened. Jars are sealed with low pressure inside, which pulls the center of the metal lid downward. If air gets into the jar, that central button pops up or makes a clicking sound when pressed. If you can push the button down before opening a new jar, the seal was already broken. Save this for the next time you go grocery shopping.\n\nFollow for a new one every day.\n\n#kitchen #foodsafety #jarlid #groceryshopping #kitchenhacks #aigenerated",
+    "hook_text": "YOUR JAR'S HIDDEN *SAFETY* BUTTON",
+    "cover_text": "*SAFETY* BUTTON"
   },
   "followers": [
     {
