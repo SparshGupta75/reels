@@ -3394,16 +3394,16 @@
     }
   ],
   "pending": {
-    "id": "202612261105",
+    "id": "202612261557",
     "title": "Jar Lid Safety Button",
     "series": "hidden safety feature",
     "bank_id": "b087",
     "hook": "That small button on your jar lid tells you if it has been opened",
     "fact": "The little button in the middle of a jar lid tells you whether the jar has been opened.",
-    "narration": "That small button on your jar lid tells you if it has been opened. So why does it work? Low pressure inside the sealed jar pulls the button down. If it clicks or stays raised, air got in and the seal was broken, so press down on...",
-    "caption": "The button on a jar lid shows if it has been opened. Jars are sealed with low pressure inside, which pulls the center of the metal lid downward. If air gets into the jar, that central button pops up or makes a clicking sound when pressed. If you can push the button down before opening a new jar, the seal was already broken. Save this for the next time you go grocery shopping.\n\nFollow for a new one every day.\n\n#kitchen #foodsafety #jarlid #groceryshopping #kitchenhacks #aigenerated",
-    "hook_text": "YOUR JAR'S HIDDEN *SAFETY* BUTTON",
-    "cover_text": "*SAFETY* BUTTON"
+    "narration": "That small button on your jar lid tells you if it has been opened. So how does it work? Low pressure inside pulls the metal center down. If you push it and hear a click, air got in and the seal was broken. Be sure to check...",
+    "caption": "The jar lid button tells you if a jar was opened.\n\nWhen a jar is sealed with low pressure inside, that pulls the center of the metal lid downward. If air enters the jar, the seal is broken and the button pops back up or clicks. Giving that metal circle a quick tap at the store helps show if it was opened. I check the lid before putting it in my cart now.\n\nSave this for the next time you go shopping.\n\nFollow for a new one every day.\n\n#foodsafety #kitchenhacks #jarlids #groceryshopping #smartshopping #aigenerated",
+    "hook_text": "THAT *BUTTON* ON YOUR JAR",
+    "cover_text": "*JAR* SAFETY BUTTON"
   },
   "followers": [
     {
