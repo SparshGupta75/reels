@@ -3394,15 +3394,15 @@
     }
   ],
   "pending": {
-    "id": "202612270627",
-    "title": "Jar Safety Button Hidden Feature",
+    "id": "202612271111",
+    "title": "Jar Lid Safety Button",
     "series": "hidden safety feature",
     "bank_id": "b087",
-    "hook": "This little button tells you if a jar has been opened",
+    "hook": "Your jar lid has a safety button",
     "fact": "The little button in the middle of a jar lid tells you whether the jar has been opened.",
-    "narration": "This little button tells you if a jar has been opened. So how does it work? When the jar is sealed, low pressure is created inside. This pulls the metal circle down. If you see it sticking up, air got inside. Just look at this little button",
-    "caption": "The button in the middle of a jar lid tells you whether the jar has been opened.\n\nThe jar is sealed with low pressure inside. This pulls the metal center down. If the seal is broken, air gets inside and the button pops up. You can check a jar by pressing the center. If it makes a clicking sound or pops up, the seal was broken.\n\nSend this to the person who does the grocery shopping. 🥫\n\nFollow for a new one every day.\n\n#foodsafety #shopping #jarbutton #kitchenhacks #grocerytips #aigenerated",
-    "hook_text": "THIS *BUTTON* KEEPS YOU SAFE",
+    "narration": "Your jar lid has a safety button. So how does it work? Low pressure inside pulls the metal down. If someone opens it, outside air rushes in and pops it up with a click. So before buying food, check if",
+    "caption": "The jar lid safety button is there to show if the jar was opened. When a jar is sealed, low pressure inside pulls the center of the metal lid down. If that little circle is popped up or makes a clicking sound when you press it, air got inside and the seal was broken. Give that center button a press before choosing a jar. Save this for the next time you buy a jar.\n\nFollow for a new one every day.\n\n#foodsafety #kitchenhacks #jarlid #groceryshopping #pantrytips #aigenerated",
+    "hook_text": "YOUR JAR LID HAS A *BUTTON*",
     "cover_text": "*SAFETY* BUTTON"
   },
   "followers": [
