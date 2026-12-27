@@ -3394,16 +3394,16 @@
     }
   ],
   "pending": {
-    "id": "202612261557",
-    "title": "Jar Lid Safety Button",
+    "id": "202612270627",
+    "title": "Jar Safety Button Hidden Feature",
     "series": "hidden safety feature",
     "bank_id": "b087",
-    "hook": "That small button on your jar lid tells you if it has been opened",
+    "hook": "This little button tells you if a jar has been opened",
     "fact": "The little button in the middle of a jar lid tells you whether the jar has been opened.",
-    "narration": "That small button on your jar lid tells you if it has been opened. So how does it work? Low pressure inside pulls the metal center down. If you push it and hear a click, air got in and the seal was broken. Be sure to check...",
-    "caption": "The jar lid button tells you if a jar was opened.\n\nWhen a jar is sealed with low pressure inside, that pulls the center of the metal lid downward. If air enters the jar, the seal is broken and the button pops back up or clicks. Giving that metal circle a quick tap at the store helps show if it was opened. I check the lid before putting it in my cart now.\n\nSave this for the next time you go shopping.\n\nFollow for a new one every day.\n\n#foodsafety #kitchenhacks #jarlids #groceryshopping #smartshopping #aigenerated",
-    "hook_text": "THAT *BUTTON* ON YOUR JAR",
-    "cover_text": "*JAR* SAFETY BUTTON"
+    "narration": "This little button tells you if a jar has been opened. So how does it work? When the jar is sealed, low pressure is created inside. This pulls the metal circle down. If you see it sticking up, air got inside. Just look at this little button",
+    "caption": "The button in the middle of a jar lid tells you whether the jar has been opened.\n\nThe jar is sealed with low pressure inside. This pulls the metal center down. If the seal is broken, air gets inside and the button pops up. You can check a jar by pressing the center. If it makes a clicking sound or pops up, the seal was broken.\n\nSend this to the person who does the grocery shopping. 🥫\n\nFollow for a new one every day.\n\n#foodsafety #shopping #jarbutton #kitchenhacks #grocerytips #aigenerated",
+    "hook_text": "THIS *BUTTON* KEEPS YOU SAFE",
+    "cover_text": "*SAFETY* BUTTON"
   },
   "followers": [
     {
