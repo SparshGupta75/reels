@@ -3394,16 +3394,16 @@
     }
   ],
   "pending": {
-    "id": "202612280627",
-    "title": "The Secret Jar Lid Button",
+    "id": "202612281104",
+    "title": "The Jar Lid Safety Button",
     "series": "hidden safety feature",
     "bank_id": "b087",
-    "hook": "That little button on the lid tells you if the jar was opened",
+    "hook": "That tiny bump on your jar lid tells you whether the jar has been opened",
     "fact": "The little button in the middle of a jar lid tells you whether the jar has been opened.",
-    "narration": "That little button on the lid tells you if the jar was opened. So how does it work? Low pressure inside the jar pulls the metal center down. If that circle pops up and clicks before you twist, air got inside, which proves",
-    "caption": "The jar lid button tells you if your food is sealed. Low pressure inside the jar pulls the metal center downward until it stays down. If the seal is broken, air rushes in and pops that button right up. I press the center of the jar to make sure it stays silent. Save this for the next time you go grocery shopping.\n\nFollow for a new one every day.\n\n#foodsafety #grocerytips #jarlid #canningtips #kitchensafety #aigenerated",
-    "hook_text": "YOUR JAR HAS A *BUTTON*",
-    "cover_text": "*SAFETY* BUTTON"
+    "narration": "That tiny bump on your jar lid tells you whether the jar has been opened. So how does it work? The jar is sealed with low pressure inside, which pulls the button down. If it pops up or clicks, air got in and the seal was broken, proving...",
+    "caption": "The jar lid button tells you whether the jar has been opened. The jar is sealed with low pressure inside, which pulls the button down; if it pops up or clicks, air got in and the seal was broken.\n\nFollow for a new one every day.\n\n#foodsafety #kitchenhacks #jarlid #canningtips #groceryshopping #aigenerated",
+    "hook_text": "YOUR JAR HAS A *SAFETY* BUMP",
+    "cover_text": "*SAFETY* BUMP"
   },
   "followers": [
     {
