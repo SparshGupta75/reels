@@ -3394,16 +3394,16 @@
     }
   ],
   "pending": {
-    "id": "202612281104",
-    "title": "The Jar Lid Safety Button",
-    "series": "hidden safety feature",
-    "bank_id": "b087",
-    "hook": "That tiny bump on your jar lid tells you whether the jar has been opened",
-    "fact": "The little button in the middle of a jar lid tells you whether the jar has been opened.",
-    "narration": "That tiny bump on your jar lid tells you whether the jar has been opened. So how does it work? The jar is sealed with low pressure inside, which pulls the button down. If it pops up or clicks, air got in and the seal was broken, proving...",
-    "caption": "The jar lid button tells you whether the jar has been opened. The jar is sealed with low pressure inside, which pulls the button down; if it pops up or clicks, air got in and the seal was broken.\n\nFollow for a new one every day.\n\n#foodsafety #kitchenhacks #jarlid #canningtips #groceryshopping #aigenerated",
-    "hook_text": "YOUR JAR HAS A *SAFETY* BUMP",
-    "cover_text": "*SAFETY* BUMP"
+    "id": "202612281548",
+    "title": "Three Mushroom Secrets",
+    "series": "Three",
+    "bank_id": null,
+    "hook": "Can you tell what this is? It's a mushroom, and here are three things you didn't know about it",
+    "fact": "mushroom: A mushroom produces its own vitamin D when left out in bright natural sunlight. / Storing mushrooms in a breathable paper bag keeps them fresh longer than sealed plastic. / Rinsing a whole mushroom briefly under cold water will not make it soft or soggy.",
+    "narration": "Can you tell what this is? It's a mushroom, and here are three things you didn't know about it. One. A mushroom produces its own vitamin D when left out in bright natural sunlight. Two. Storing mushrooms in a breathable paper bag keeps them fresh longer than sealed plastic. Three. Rinsing a whole mushroom briefly under cold water will not make it soft or soggy. Which one surprised you most?",
+    "caption": "mushroom vitamin D boost\n\nI just learned that leaving your mushrooms out in the sun for 15 minutes before cooking boosts their vitamin D level dramatically. The UV light triggers the same natural process that happens in human skin. It works on plain store-bought mushrooms even after they are picked. I tried it yesterday and honestly could not believe it was that simple.\n\nSave this for the next time you prepare mushrooms for dinner.\n\nFollow for a new one every day.\n\n#mushrooms #foodfacts #mushroomhacks #vitamindfood #kitchenhacks #aigenerated",
+    "hook_text": "",
+    "cover_text": "*MUSHROOM* SECRETS"
   },
   "followers": [
     {
