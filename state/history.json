@@ -3391,20 +3391,24 @@
         "ig_reels_avg_watch_time": 5712
       },
       "metrics_stage": "48h"
+    },
+    {
+      "id": "202612291104",
+      "title": "The Jar Lid Safety Button",
+      "series": "hidden safety feature",
+      "bank_id": "b087",
+      "hook": "Your glass jar lid has a little button",
+      "fact": "The little button in the middle of a jar lid tells you whether the jar has been opened.",
+      "narration": "Your glass jar lid has a little button. So how does it work? The jar is sealed with low pressure inside, pulling the metal button down. If someone opens it, air gets in and the center pops up, which is why you should check...",
+      "caption": "The jar lid button is there to show if your food has been opened.\n\nJars are sealed with low pressure inside. That low pressure pulls the little button in the middle of the lid downward. If the seal breaks, air gets inside and the button pops up or clicks. You can press that little circle in the store before buying. If it clicks, the seal is already broken.\n\nSave this for the next time you go grocery shopping.\n\nFollow for a new one every day.\n\n#foodsafety #kitchenhacks #jarsafetybutton #canning #foodpackaging #aigenerated",
+      "hook_text": "YOUR JAR'S HIDDEN *SAFETY* BUTTON",
+      "cover_text": "*SAFETY* BUTTON",
+      "media_id": "18085796951403681",
+      "permalink": "https://www.instagram.com/reel/DhiH7gOhuHJ/",
+      "posted_at": "2026-12-29T12:55:23+00:00"
     }
   ],
-  "pending": {
-    "id": "202612290627",
-    "title": "The Secret Jar Button",
-    "series": "hidden safety feature",
-    "bank_id": "b087",
-    "hook": "Your jar lid has a button",
-    "fact": "The little button in the middle of a jar lid tells you whether the jar has been opened.",
-    "narration": "Your jar lid has a button. How does it actually tell? A tiny dip in the middle is pulled down because the air inside was removed. If the metal button is popped up, air got in and the seal was broken.",
-    "caption": "jar lid button\n\nThe air inside is low pressure, which pulls the metal down. If it pops up or clicks, air got in and the seal was broken. I tap mine at the store now just to be sure.\n\nSend this to the person who buys the groceries.\n\nFollow for a new one every day.\n\n#foodsafety #kitchenhacks #jarlid #groceryhacks #groceryshopping #aigenerated",
-    "hook_text": "YOUR JAR HAS A *BUTTON*",
-    "cover_text": "*SAFETY* BUTTON"
-  },
+  "pending": null,
   "followers": [
     {
       "date": "2026-10-11",
