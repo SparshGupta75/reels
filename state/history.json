@@ -3394,16 +3394,16 @@
     }
   ],
   "pending": {
-    "id": "202612281548",
-    "title": "Three Mushroom Secrets",
-    "series": "Three",
-    "bank_id": null,
-    "hook": "Can you tell what this is? It's a mushroom, and here are three things you didn't know about it",
-    "fact": "mushroom: A mushroom produces its own vitamin D when left out in bright natural sunlight. / Storing mushrooms in a breathable paper bag keeps them fresh longer than sealed plastic. / Rinsing a whole mushroom briefly under cold water will not make it soft or soggy.",
-    "narration": "Can you tell what this is? It's a mushroom, and here are three things you didn't know about it. One. A mushroom produces its own vitamin D when left out in bright natural sunlight. Two. Storing mushrooms in a breathable paper bag keeps them fresh longer than sealed plastic. Three. Rinsing a whole mushroom briefly under cold water will not make it soft or soggy. Which one surprised you most?",
-    "caption": "mushroom vitamin D boost\n\nI just learned that leaving your mushrooms out in the sun for 15 minutes before cooking boosts their vitamin D level dramatically. The UV light triggers the same natural process that happens in human skin. It works on plain store-bought mushrooms even after they are picked. I tried it yesterday and honestly could not believe it was that simple.\n\nSave this for the next time you prepare mushrooms for dinner.\n\nFollow for a new one every day.\n\n#mushrooms #foodfacts #mushroomhacks #vitamindfood #kitchenhacks #aigenerated",
-    "hook_text": "",
-    "cover_text": "*MUSHROOM* SECRETS"
+    "id": "202612290627",
+    "title": "The Secret Jar Button",
+    "series": "hidden safety feature",
+    "bank_id": "b087",
+    "hook": "Your jar lid has a button",
+    "fact": "The little button in the middle of a jar lid tells you whether the jar has been opened.",
+    "narration": "Your jar lid has a button. How does it actually tell? A tiny dip in the middle is pulled down because the air inside was removed. If the metal button is popped up, air got in and the seal was broken.",
+    "caption": "jar lid button\n\nThe air inside is low pressure, which pulls the metal down. If it pops up or clicks, air got in and the seal was broken. I tap mine at the store now just to be sure.\n\nSend this to the person who buys the groceries.\n\nFollow for a new one every day.\n\n#foodsafety #kitchenhacks #jarlid #groceryhacks #groceryshopping #aigenerated",
+    "hook_text": "YOUR JAR HAS A *BUTTON*",
+    "cover_text": "*SAFETY* BUTTON"
   },
   "followers": [
     {
