@@ -3390,7 +3390,7 @@
         "shares": 0,
         "ig_reels_avg_watch_time": 5712
       },
-      "metrics_stage": "48h"
+      "metrics_stage": "7d"
     },
     {
       "id": "202612291104",
@@ -3438,7 +3438,18 @@
       "posted_at": "2026-12-30T11:19:28+00:00"
     }
   ],
-  "pending": null,
+  "pending": {
+    "id": "202612301239",
+    "title": "Tape Measure Secrets",
+    "series": "Three",
+    "bank_id": null,
+    "hook": "Can you tell what this is? It's a tape measure, and here are three things you didn't know about it",
+    "fact": "tape measure: The metal end hook is loose on purpose so inside and outside measurements are equally accurate. / The small slot in the metal hook can grab onto a screw head so it stays put. / The rough edge on the hook lets you scratch a visible mark directly onto wood.",
+    "narration": "Can you tell what this is? It's a tape measure, and here are three things you didn't know about it. One. The metal end hook is loose on purpose so inside and outside measurements are equally accurate. Two. The small slot in the metal hook can grab onto a screw head so it stays put. Three. The rough edge on the hook lets you scratch a visible mark directly onto wood. Which one surprised you most?",
+    "caption": "The loose end hook on a tape measure is there on purpose.\n\nLook at the metal tip at the very front of your tape. It slides back and forth by exactly one sixteenth of an inch, which matches the thickness of the metal hook itself. When you push against a wall, it slides inward to compensate for the metal. When you hook onto an edge and pull, it slides out to give you the exact same measurement. I always assumed mine was just worn out.\n\nSend this to the person who loves doing DIY projects around the house.\n\nFollow for a new one every day.\n\n#tapemeasure #diytools #tooltips #woodworkingtips #diytips #aigenerated",
+    "hook_text": "",
+    "cover_text": "*TAPE* MEASURE SECRETS"
+  },
   "followers": [
     {
       "date": "2026-10-11",
