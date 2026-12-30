@@ -3365,7 +3365,7 @@
         "shares": 0,
         "ig_reels_avg_watch_time": 5680
       },
-      "metrics_stage": "48h"
+      "metrics_stage": "7d"
     },
     {
       "id": "202612231026",
@@ -3421,6 +3421,21 @@
       "media_id": "18163590955516940",
       "permalink": "https://www.instagram.com/reel/DhkGc93xyTK/",
       "posted_at": "2026-12-30T07:21:40+00:00"
+    },
+    {
+      "id": "202612301026",
+      "title": "The Secret Design of a Cat's Tongue",
+      "series": "hidden design of a cat's tongue",
+      "bank_id": "b077",
+      "hook": "Your cat's tongue spines are hollow",
+      "fact": "The tiny hooks on a cat's tongue are hollow, and they soak up saliva to clean right down to the skin.",
+      "narration": "Your cat's tongue spines are hollow. Why are they shaped like that? Each little hook has a scoop-shaped tip, pulling up saliva and soaking through fur down to the skin. It cleans deep down where it's needed most, which is why...",
+      "caption": "Cat tongue spines are actually hollow scoops.\n\nI always thought a cat's tongue was just rough like sandpaper, but researchers found something much cooler. Each little spine has a scoop-shaped tip that wicks up saliva. When your cat grooms, these spines carry the moisture deep into the fur down to the skin. If you look closely at your cat next time they yawn, you can actually see those tiny spines. It makes total sense how it helps them clean so deeply.\n\nSend this to someone who owns a cat.\n\nFollow for a new one every day.\n\n#cats #petscience #cattongue #catfacts #catgrooming #aigenerated",
+      "hook_text": "YOUR CAT'S TONGUE IS *HOLLOW*",
+      "cover_text": "*HOLLOW* TONGUES",
+      "media_id": "18066559409797479",
+      "permalink": "https://www.instagram.com/reel/DhkhwDIKqgz/",
+      "posted_at": "2026-12-30T11:19:28+00:00"
     }
   ],
   "pending": null,
