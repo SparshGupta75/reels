@@ -3340,7 +3340,7 @@
         "shares": 0,
         "ig_reels_avg_watch_time": 6154
       },
-      "metrics_stage": "48h"
+      "metrics_stage": "7d"
     },
     {
       "id": "202612230627",
@@ -3406,6 +3406,21 @@
       "media_id": "18085796951403681",
       "permalink": "https://www.instagram.com/reel/DhiH7gOhuHJ/",
       "posted_at": "2026-12-29T12:55:23+00:00"
+    },
+    {
+      "id": "202612300627",
+      "title": "The Wartime Carrot Myth",
+      "series": "food myth with a story",
+      "bank_id": "b080",
+      "hook": "A wartime cover story gave carrots their superpower",
+      "fact": "The idea that carrots help you see in the dark was spread as a wartime cover story.",
+      "narration": "A wartime cover story gave carrots their superpower. What were they hiding? In the Second World War, pilots secretly used new radar. To protect that secret, the British said eating carrots helped them see in the dark. People still fall for it because",
+      "caption": "Carrots helping you see in the dark was a wartime cover story.\n\nIn the Second World War, the British said pilots ate carrots to hide that they were really using new radar. Carrots only help if you lack vitamin A.\n\nSend this to the person who told you to finish your carrots.\n\nFollow for a new one every day.\n\n#foodhistory #foodmyths #carrotfacts #wartimehistory #nutritionfacts #aigenerated",
+      "hook_text": "CARROTS DO *NOT* HELP VISION",
+      "cover_text": "*CARROT* MYTH",
+      "media_id": "18163590955516940",
+      "permalink": "https://www.instagram.com/reel/DhkGc93xyTK/",
+      "posted_at": "2026-12-30T07:21:40+00:00"
     }
   ],
   "pending": null,
