@@ -3405,7 +3405,17 @@
       "cover_text": "*SAFETY* BUTTON",
       "media_id": "18085796951403681",
       "permalink": "https://www.instagram.com/reel/DhiH7gOhuHJ/",
-      "posted_at": "2026-12-29T12:55:23+00:00"
+      "posted_at": "2026-12-29T12:55:23+00:00",
+      "metrics": {
+        "views": 160,
+        "reach": 119,
+        "likes": 0,
+        "comments": 0,
+        "saved": 0,
+        "shares": 0,
+        "ig_reels_avg_watch_time": 7809
+      },
+      "metrics_stage": "48h"
     },
     {
       "id": "202612300627",
@@ -3439,16 +3449,16 @@
     }
   ],
   "pending": {
-    "id": "202612311106",
-    "title": "Dog Nose Prints",
-    "series": "pet you can identify",
-    "bank_id": "b079",
-    "hook": "Your dog has a unique print, like a fingerprint",
-    "fact": "Every dog's nose print is unique, like a human fingerprint.",
-    "narration": "Your dog has a unique print, like a fingerprint. Where is it hiding? Look right at their wet leather nose. Every tiny ridge and bump forms a pattern that is unique to them, just like swirls on your thumb. Some services have even used them because",
-    "caption": "A dog nose print is unique to every pup.\n\nIf you look closely at your dog's nose, that pebbled texture isn't random at all. The bumps, ridges, and tiny creases form a pattern that is different on every dog. Some services have actually used nose prints to identify lost pets. You can even check your dog's nose right now to see the ridges for yourself.\n\nSend this to the person who loves dogs more than anyone else.\n\nFollow for a new one every day.\n\n#dogcare #petfacts #dognose #doganatomy #pettips #aigenerated",
-    "hook_text": "YOUR DOG HAS A *FINGERPRINT*",
-    "cover_text": "*NOSE* PRINTS"
+    "id": "202612311546",
+    "title": "Three Lemon Facts",
+    "series": "Three",
+    "bank_id": null,
+    "hook": "Can you tell what this is? It's a lemon, and here are three things you didn't know about it",
+    "fact": "lemon: A whole lemon floats in water, but a green lime sinks straight to the bottom. / Lemon trees can produce flowers and ripe yellow lemons at the exact same time. / Rubbing lemon juice onto freshly cut apple slices prevents them from turning brown.",
+    "narration": "Can you tell what this is? It's a lemon, and here are three things you didn't know about it. One. A whole lemon floats in water, but a green lime sinks straight to the bottom. Two. Lemon trees can produce flowers and ripe yellow lemons at the exact same time. Three. Rubbing lemon juice onto freshly cut apple slices prevents them from turning brown. Which one surprised you most?",
+    "caption": "I finally figured out why a lemon floating in water actually happens while limes sink every single time.\n\nIt all comes down to density and air pockets in the rind. A lemon peel is super thick and squishy, full of tiny air pockets that make up about twenty percent of its total size. Limes have much thinner, denser skins that just sink right away. I honestly thought they would act the same.\n\nSave this for the next time you set up drinks for a party.\n\nFollow for a new one every day.\n\n#lemon #citrus #lemontips #lemonfacts #citrusfruit #aigenerated",
+    "hook_text": "",
+    "cover_text": "*LEMON* SECRETS"
   },
   "followers": [
     {
