@@ -3455,20 +3455,30 @@
       "cover_text": "*HOLLOW* TONGUES",
       "media_id": "18066559409797479",
       "permalink": "https://www.instagram.com/reel/DhkhwDIKqgz/",
-      "posted_at": "2026-12-30T11:19:28+00:00"
+      "posted_at": "2026-12-30T11:19:28+00:00",
+      "metrics": {
+        "views": 6,
+        "reach": 2,
+        "likes": 0,
+        "comments": 0,
+        "saved": 0,
+        "shares": 0,
+        "ig_reels_avg_watch_time": 6263
+      },
+      "metrics_stage": "48h"
     }
   ],
   "pending": {
-    "id": "202701011107",
-    "title": "Dog Nose Prints",
-    "series": "pet you can identify",
-    "bank_id": "b079",
-    "hook": "Your dog has a unique fingerprint",
-    "fact": "Every dog's nose print is unique, like a human fingerprint.",
-    "narration": "Your dog has a unique fingerprint. Where is it hidden? Right on their wet nose. Every tiny bump and ridge forms a pattern that belongs to no other dog, just like the swirls on your thumb. Some services have even used them to identify lost pups, which means",
-    "caption": "Your dog's nose print is as unique as a human fingerprint.\n\nTake a close look at your pup's snout today. The raised ridges and bumps form an individual pattern unique to every single dog. In fact, some services have used nose prints to help identify lost pets. It works just like fingerprints do for us.\n\nSend this to the person who loves looking at their pup's snoot.\n\nFollow for a new one every day.\n\n#dogfacts #petcare #dognose #dogloversclub #caninefacts #aigenerated",
-    "hook_text": "YOUR DOG HAS *FINGERPRINTS*",
-    "cover_text": "*NOSE* PRINTS"
+    "id": "202701011553",
+    "title": "Three Dishwasher Facts",
+    "series": "Three",
+    "bank_id": null,
+    "hook": "Can you tell what this is? It's a dishwasher, and here are three things you didn't know about it",
+    "fact": "dishwasher: Pre-rinsing dishes before loading makes detergent less effective because it needs bits of food to cling to. / A full dishwasher uses up to five times less water than washing the same dishes by hand. / The spinning spray arms have no motor; rushing water pressure alone forces them to turn.",
+    "narration": "Can you tell what this is? It's a dishwasher, and here are three things you didn't know about it. One. Pre-rinsing dishes before loading makes detergent less effective because it needs bits of food to cling to. Two. A full dishwasher uses up to five times less water than washing the same dishes by hand. Three. The spinning spray arms have no motor; rushing water pressure alone forces them to turn. Which one surprised you most?",
+    "caption": "Dishwasher detergent actually cleans dirty plates better when you skip pre-rinsing.\n\nModern dishwasher tablets use enzymes designed to latch onto food particles, break them down, and wash them away. When you rinse plates completely clean beforehand, those enzymes just float around with nothing to grab onto and rinse down the drain wasted. A standard dishwasher cycle uses about 12 litres of water, while hand-washing the same load in a running sink easily eats up over 60 litres. Scraping the solid scraps into the bin is all you really need to do. I felt so silly learning how much water I was wasting at the sink. 🍽️\n\nSend this to the person who always rinses their dishes before loading the machine.\n\nFollow for a new one every day.\n\n#kitchenappliances #cleantok #dishwashertips #dishwashertablets #kitchenhacks #aigenerated",
+    "hook_text": "",
+    "cover_text": "*DISHWASHER* SECRETS"
   },
   "followers": [
     {
